@@ -1,0 +1,1202 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSeconds": 441.395,
+  "durationInFrames": 13242,
+  "sourceAudio": "voiceover.m4a",
+  "sourceSha256": "98321bf3def2d9dedbcf5cf1e96de67f73ae7c365fa860ba889049b9ad6f8c34",
+  "alignmentMethod": "Monotonic character alignment of phonetic-normalized authoritative script to Whisper multilingual small Hindi transcription; reviewed phrase anchors; no forced word-level alignment.",
+  "precision": "Approximate phrase-level timestamps. Small-model recognition errors and phrase timing uncertainty remain; on-screen text uses the original script concepts.",
+  "framePaddingSeconds": 0.0049999999999954525,
+  "scenes": [
+    {
+      "id": 1,
+      "name": "Opening hook",
+      "title": "The payment you know",
+      "component": "OpeningHook",
+      "startSeconds": 0,
+      "endSeconds": 30.066666666666666,
+      "startFrame": 0,
+      "durationInFrames": 902,
+      "narrationSegment": "आपने Google Pay खोला, पाँच सौ रुपये Enter किए, अपना यू पी आई पिन डाला, और कुछ ही Seconds में पैसे दूसरे इंसान के Bank Account में पहुँच गए।\n\nलेकिन इतनी जल्दी पैसे Transfer कैसे हुए?\n\nक्या Google Pay के पास आपका पैसा होता है? दो अलग-अलग Banks आपस में Communication कैसे करते हैं?\n\nऔर अगर पैसे आपके Account से कट जाएँ, लेकिन सामने वाले को न मिलें, तो क्या होता है?\n\nआज समझते हैं इसके पीछे काम करने वाली Programming और Technology को।",
+      "animationCues": [
+        {
+          "id": "0",
+          "paragraph": 0,
+          "startSeconds": 0,
+          "endSeconds": 9.44,
+          "startFrame": 0,
+          "narration": "आपने Google Pay खोला, पाँच सौ रुपये Enter किए, अपना यू पी आई पिन डाला, और कुछ ही Seconds में पैसे दूसरे इंसान के Bank Account में पहुँच गए।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "1",
+          "paragraph": 1,
+          "startSeconds": 9.44,
+          "endSeconds": 12.54,
+          "startFrame": 283,
+          "narration": "लेकिन इतनी जल्दी पैसे Transfer कैसे हुए?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "2",
+          "paragraph": 2,
+          "startSeconds": 12.54,
+          "endSeconds": 19.1,
+          "startFrame": 376,
+          "narration": "क्या Google Pay के पास आपका पैसा होता है? दो अलग-अलग Banks आपस में Communication कैसे करते हैं?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "3",
+          "paragraph": 3,
+          "startSeconds": 19.1,
+          "endSeconds": 25,
+          "startFrame": 573,
+          "narration": "और अगर पैसे आपके Account से कट जाएँ, लेकिन सामने वाले को न मिलें, तो क्या होता है?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "4",
+          "paragraph": 4,
+          "startSeconds": 25,
+          "endSeconds": 30.06,
+          "startFrame": 750,
+          "narration": "आज समझते हैं इसके पीछे काम करने वाली Programming और Technology को।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.amount",
+          "paragraph": 0,
+          "startSeconds": 1.16,
+          "endSeconds": 9.44,
+          "startFrame": 35,
+          "narration": "पाँच सौ",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.pay",
+          "paragraph": 0,
+          "startSeconds": 3.03,
+          "endSeconds": 9.44,
+          "startFrame": 91,
+          "narration": "Enter किए",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.pin",
+          "paragraph": 0,
+          "startSeconds": 3.97,
+          "endSeconds": 9.44,
+          "startFrame": 119,
+          "narration": "अपना यू",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.processing",
+          "paragraph": 0,
+          "startSeconds": 5.17,
+          "endSeconds": 9.44,
+          "startFrame": 155,
+          "narration": "और कुछ",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.success",
+          "paragraph": 0,
+          "startSeconds": 8.64,
+          "endSeconds": 9.44,
+          "startFrame": 259,
+          "narration": "पहुँच गए",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "hook.communication",
+          "paragraph": 2,
+          "startSeconds": 15.3,
+          "endSeconds": 19.1,
+          "startFrame": 459,
+          "narration": "दो अलग-अलग",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 2,
+      "name": "Payment interface",
+      "title": "Where is your money?",
+      "component": "PaymentInterface",
+      "startSeconds": 30.066666666666666,
+      "endSeconds": 65.1,
+      "startFrame": 902,
+      "durationInFrames": 1051,
+      "narrationSegment": "सबसे पहले एक बात समझते हैं।\n\nजब आप अपने Bank Account से Google Pay के जरिए Payment करते हो, तो आपका पैसा Google Pay के पास जमा नहीं होता।\n\nGoogle Pay एक ऐसा Application है, जो आपके Payment Request को Banking System तक पहुँचाने में मदद करता है।\n\nइसके पीछे काम करता है यू पी आई, यानी Unified Payments Interface।\n\nइसे एन पी सी आई, यानी National Payments Corporation of India ने Develop किया है।\n\nयू पी आई एक ऐसा Payment System है, जिसकी मदद से अलग-अलग Banks के Accounts के बीच तुरंत पैसे Transfer किए जा सकते हैं।",
+      "animationCues": [
+        {
+          "id": "5",
+          "paragraph": 5,
+          "startSeconds": 30.06,
+          "endSeconds": 32.9,
+          "startFrame": 902,
+          "narration": "सबसे पहले एक बात समझते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "6",
+          "paragraph": 6,
+          "startSeconds": 32.9,
+          "endSeconds": 39.86,
+          "startFrame": 987,
+          "narration": "जब आप अपने Bank Account से Google Pay के जरिए Payment करते हो, तो आपका पैसा Google Pay के पास जमा नहीं होता।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "7",
+          "paragraph": 7,
+          "startSeconds": 39.86,
+          "endSeconds": 46.7,
+          "startFrame": 1196,
+          "narration": "Google Pay एक ऐसा Application है, जो आपके Payment Request को Banking System तक पहुँचाने में मदद करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "8",
+          "paragraph": 8,
+          "startSeconds": 46.7,
+          "endSeconds": 51.7,
+          "startFrame": 1401,
+          "narration": "इसके पीछे काम करता है यू पी आई, यानी Unified Payments Interface।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "9",
+          "paragraph": 9,
+          "startSeconds": 51.7,
+          "endSeconds": 57.3,
+          "startFrame": 1551,
+          "narration": "इसे एन पी सी आई, यानी National Payments Corporation of India ने Develop किया है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "10",
+          "paragraph": 10,
+          "startSeconds": 57.3,
+          "endSeconds": 65.1,
+          "startFrame": 1719,
+          "narration": "यू पी आई एक ऐसा Payment System है, जिसकी मदद से अलग-अलग Banks के Accounts के बीच तुरंत पैसे Transfer किए जा सकते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "upi.introduce",
+          "paragraph": 8,
+          "startSeconds": 48.73,
+          "endSeconds": 51.7,
+          "startFrame": 1462,
+          "narration": "यू पी आई",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "npci.introduce",
+          "paragraph": 9,
+          "startSeconds": 51.7,
+          "endSeconds": 57.3,
+          "startFrame": 1551,
+          "narration": "एन पी सी आई",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 3,
+      "name": "UPI ID",
+      "title": "How does your payment find Rahul?",
+      "component": "AddressResolution",
+      "startSeconds": 65.1,
+      "endSeconds": 102.3,
+      "startFrame": 1953,
+      "durationInFrames": 1116,
+      "narrationSegment": "लेकिन Google Pay को कैसे पता चलता है कि पैसे किस Bank Account में भेजने हैं?\n\nइसके लिए यू पी आई में इस्तेमाल होता है Virtual Payment Address, जिसे हम यू पी आई आई डी भी कहते हैं।\n\nआप इसे अपने Bank Account का एक Digital Address समझ सकते हो।\n\nजैसे किसी इंसान को Email भेजने के लिए उसकी Email ID चाहिए, वैसे ही Payment भेजने के लिए उसकी यू पी आई आई डी इस्तेमाल की जा सकती है।\n\nPayment System इस Address से जुड़ी Banking Information को पहचानता है।\n\nइसी वजह से पैसे भेजने के लिए आपको हर बार सामने वाले का Bank Account Number और आई एफ एस सी Code जानने की जरूरत नहीं होती।",
+      "animationCues": [
+        {
+          "id": "11",
+          "paragraph": 11,
+          "startSeconds": 65.1,
+          "endSeconds": 70.2,
+          "startFrame": 1953,
+          "narration": "लेकिन Google Pay को कैसे पता चलता है कि पैसे किस Bank Account में भेजने हैं?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "12",
+          "paragraph": 12,
+          "startSeconds": 70.2,
+          "endSeconds": 76.9,
+          "startFrame": 2106,
+          "narration": "इसके लिए यू पी आई में इस्तेमाल होता है Virtual Payment Address, जिसे हम यू पी आई आई डी भी कहते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "13",
+          "paragraph": 13,
+          "startSeconds": 76.9,
+          "endSeconds": 81.1,
+          "startFrame": 2307,
+          "narration": "आप इसे अपने Bank Account का एक Digital Address समझ सकते हो।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "14",
+          "paragraph": 14,
+          "startSeconds": 81.1,
+          "endSeconds": 90.2,
+          "startFrame": 2433,
+          "narration": "जैसे किसी इंसान को Email भेजने के लिए उसकी Email ID चाहिए, वैसे ही Payment भेजने के लिए उसकी यू पी आई आई डी इस्तेमाल की जा सकती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "15",
+          "paragraph": 15,
+          "startSeconds": 90.2,
+          "endSeconds": 94.5,
+          "startFrame": 2706,
+          "narration": "Payment System इस Address से जुड़ी Banking Information को पहचानता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "16",
+          "paragraph": 16,
+          "startSeconds": 94.5,
+          "endSeconds": 102.3,
+          "startFrame": 2835,
+          "narration": "इसी वजह से पैसे भेजने के लिए आपको हर बार सामने वाले का Bank Account Number और आई एफ एस सी Code जानने की जरूरत नहीं होती।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "address.payment",
+          "paragraph": 14,
+          "startSeconds": 85.5,
+          "endSeconds": 90.2,
+          "startFrame": 2565,
+          "narration": "वैसे ही Payment",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 4,
+      "name": "Payment request",
+      "title": "What happens when you press Pay?",
+      "component": "PaymentRequest",
+      "startSeconds": 102.3,
+      "endSeconds": 145,
+      "startFrame": 3069,
+      "durationInFrames": 1281,
+      "narrationSegment": "अब मान लेते हैं कि आपको राहुल को पाँच सौ रुपये भेजने हैं।\n\nजैसे ही आप Payment शुरू करते हो, Application आपके Payment की जरूरी Information तैयार करता है।\n\nइसमें Amount, Sender और Receiver की Information, और Transaction की एक Unique Identity जैसी Details होती हैं।\n\nअलग-अलग Software Systems के बीच इस Information को Exchange करने के लिए ए पी आई का इस्तेमाल किया जाता है।\n\nGoogle Pay अपने Partner Banking System के जरिए Payment Request को यू पी आई Network तक पहुँचाता है।\n\nफिर यू पी आई Network इस Request को संबंधित Banks तक पहुँचाने में मदद करता है।\n\nयानी कुछ ही Seconds में कई अलग-अलग Software Systems एक-दूसरे के साथ Communication कर रहे होते हैं।",
+      "animationCues": [
+        {
+          "id": "17",
+          "paragraph": 17,
+          "startSeconds": 102.3,
+          "endSeconds": 106.5,
+          "startFrame": 3069,
+          "narration": "अब मान लेते हैं कि आपको राहुल को पाँच सौ रुपये भेजने हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "18",
+          "paragraph": 18,
+          "startSeconds": 106.5,
+          "endSeconds": 112.9,
+          "startFrame": 3195,
+          "narration": "जैसे ही आप Payment शुरू करते हो, Application आपके Payment की जरूरी Information तैयार करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "19",
+          "paragraph": 19,
+          "startSeconds": 112.9,
+          "endSeconds": 120.3,
+          "startFrame": 3387,
+          "narration": "इसमें Amount, Sender और Receiver की Information, और Transaction की एक Unique Identity जैसी Details होती हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "20",
+          "paragraph": 20,
+          "startSeconds": 120.3,
+          "endSeconds": 126.9,
+          "startFrame": 3609,
+          "narration": "अलग-अलग Software Systems के बीच इस Information को Exchange करने के लिए ए पी आई का इस्तेमाल किया जाता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "21",
+          "paragraph": 21,
+          "startSeconds": 126.9,
+          "endSeconds": 133.4,
+          "startFrame": 3807,
+          "narration": "Google Pay अपने Partner Banking System के जरिए Payment Request को यू पी आई Network तक पहुँचाता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "22",
+          "paragraph": 22,
+          "startSeconds": 133.4,
+          "endSeconds": 138.6,
+          "startFrame": 4002,
+          "narration": "फिर यू पी आई Network इस Request को संबंधित Banks तक पहुँचाने में मदद करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "23",
+          "paragraph": 23,
+          "startSeconds": 138.6,
+          "endSeconds": 145,
+          "startFrame": 4158,
+          "narration": "यानी कुछ ही Seconds में कई अलग-अलग Software Systems एक-दूसरे के साथ Communication कर रहे होते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "request.amount",
+          "paragraph": 19,
+          "startSeconds": 113.3,
+          "endSeconds": 120.3,
+          "startFrame": 3399,
+          "narration": "Amount",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "request.sender",
+          "paragraph": 19,
+          "startSeconds": 114,
+          "endSeconds": 120.3,
+          "startFrame": 3420,
+          "narration": "Sender",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "request.receiver",
+          "paragraph": 19,
+          "startSeconds": 114.6,
+          "endSeconds": 120.3,
+          "startFrame": 3438,
+          "narration": "Receiver",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "request.identity",
+          "paragraph": 19,
+          "startSeconds": 118,
+          "endSeconds": 120.3,
+          "startFrame": 3540,
+          "narration": "Unique Identity",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "request.upi",
+          "paragraph": 21,
+          "startSeconds": 131.2,
+          "endSeconds": 133.4,
+          "startFrame": 3936,
+          "narration": "यू पी आई",
+          "alignment": "Reviewed approximate subphrase cue; see alignment notes",
+          "source": "transcription.json"
+        },
+        {
+          "id": "api.introduce",
+          "paragraph": 20,
+          "startSeconds": 124.5,
+          "endSeconds": 126.9,
+          "startFrame": 3735,
+          "narration": "ए पी आई",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 5,
+      "name": "Security",
+      "title": "Who authorizes the payment?",
+      "component": "PaymentSecurity",
+      "startSeconds": 145,
+      "endSeconds": 183.9,
+      "startFrame": 4350,
+      "durationInFrames": 1167,
+      "narrationSegment": "लेकिन एक जरूरी सवाल है।\n\nअगर किसी को आपका Mobile Number और यू पी आई आई डी पता हो, तो क्या वह आपके Account से पैसे निकाल सकता है?\n\nसिर्फ इतनी Information से नहीं।\n\nPayment को Authorize करने के लिए आपको अपना यू पी आई पिन Enter करना पड़ता है।\n\nआपका पिन Secure तरीके से Banking System तक पहुँचाया जाता है, जहाँ उसकी Verification होती है।\n\nअगर पिन गलत है, तो Transaction Reject हो सकती है।\n\nइस Process में Authentication और Encryption जैसी Security Techniques महत्वपूर्ण भूमिका निभाती हैं।\n\nऔर याद रखना, किसी से पैसे Receive करने के लिए अपना यू पी आई पिन डालने की जरूरत नहीं होती।",
+      "animationCues": [
+        {
+          "id": "24",
+          "paragraph": 24,
+          "startSeconds": 145,
+          "endSeconds": 147,
+          "startFrame": 4350,
+          "narration": "लेकिन एक जरूरी सवाल है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "25",
+          "paragraph": 25,
+          "startSeconds": 147,
+          "endSeconds": 153.9,
+          "startFrame": 4410,
+          "narration": "अगर किसी को आपका Mobile Number और यू पी आई आई डी पता हो, तो क्या वह आपके Account से पैसे निकाल सकता है?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "26",
+          "paragraph": 26,
+          "startSeconds": 153.9,
+          "endSeconds": 156.4,
+          "startFrame": 4617,
+          "narration": "सिर्फ इतनी Information से नहीं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "27",
+          "paragraph": 27,
+          "startSeconds": 156.4,
+          "endSeconds": 161.4,
+          "startFrame": 4692,
+          "narration": "Payment को Authorize करने के लिए आपको अपना यू पी आई पिन Enter करना पड़ता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "28",
+          "paragraph": 28,
+          "startSeconds": 161.4,
+          "endSeconds": 167.9,
+          "startFrame": 4842,
+          "narration": "आपका पिन Secure तरीके से Banking System तक पहुँचाया जाता है, जहाँ उसकी Verification होती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "29",
+          "paragraph": 29,
+          "startSeconds": 167.9,
+          "endSeconds": 171.4,
+          "startFrame": 5037,
+          "narration": "अगर पिन गलत है, तो Transaction Reject हो सकती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "30",
+          "paragraph": 30,
+          "startSeconds": 171.4,
+          "endSeconds": 177.7,
+          "startFrame": 5142,
+          "narration": "इस Process में Authentication और Encryption जैसी Security Techniques महत्वपूर्ण भूमिका निभाती हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "31",
+          "paragraph": 31,
+          "startSeconds": 177.7,
+          "endSeconds": 183.9,
+          "startFrame": 5331,
+          "narration": "और याद रखना, किसी से पैसे Receive करने के लिए अपना यू पी आई पिन डालने की जरूरत नहीं होती।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 6,
+      "name": "Digital ledgers",
+      "title": "How the money actually moves",
+      "component": "DigitalLedgers",
+      "startSeconds": 183.9,
+      "endSeconds": 237.4,
+      "startFrame": 5517,
+      "durationInFrames": 1605,
+      "narrationSegment": "अब आते हैं सबसे Interesting हिस्से पर।\n\nजब आप पाँच सौ रुपये Transfer करते हो, तो कोई Physical पैसा एक Bank से दूसरे Bank तक नहीं जाता।\n\nBanks अपने Digital Records में आपके Account Balance और Transactions की Information Maintain करते हैं।\n\nमान लेते हैं कि आपके Account में दस हजार रुपये हैं और राहुल के Account में दो हजार रुपये हैं।\n\nPayment Request मिलने के बाद आपका Bank जरूरी Validations करता है।\n\nजैसे आपके Account में पर्याप्त Balance है या नहीं, और Transaction Authorize हुई है या नहीं।\n\nसब कुछ सही होने पर आपके Account से पाँच सौ रुपये Debit किए जाते हैं।\n\nफिर Receiver के Bank में पाँच सौ रुपये Credit किए जाते हैं।\n\nअब आपके Account में नौ हजार पाँच सौ रुपये और राहुल के Account में दो हजार पाँच सौ रुपये हैं।\n\nइन Digital Records में बदलाव होने से आपको पैसे Transfer होने का अनुभव मिलता है।",
+      "animationCues": [
+        {
+          "id": "32",
+          "paragraph": 32,
+          "startSeconds": 183.9,
+          "endSeconds": 187.4,
+          "startFrame": 5517,
+          "narration": "अब आते हैं सबसे Interesting हिस्से पर।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "33",
+          "paragraph": 33,
+          "startSeconds": 187.4,
+          "endSeconds": 193.4,
+          "startFrame": 5622,
+          "narration": "जब आप पाँच सौ रुपये Transfer करते हो, तो कोई Physical पैसा एक Bank से दूसरे Bank तक नहीं जाता।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "34",
+          "paragraph": 34,
+          "startSeconds": 193.4,
+          "endSeconds": 199.9,
+          "startFrame": 5802,
+          "narration": "Banks अपने Digital Records में आपके Account Balance और Transactions की Information Maintain करते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "35",
+          "paragraph": 35,
+          "startSeconds": 199.9,
+          "endSeconds": 206.4,
+          "startFrame": 5997,
+          "narration": "मान लेते हैं कि आपके Account में दस हजार रुपये हैं और राहुल के Account में दो हजार रुपये हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "36",
+          "paragraph": 36,
+          "startSeconds": 206.4,
+          "endSeconds": 210.9,
+          "startFrame": 6192,
+          "narration": "Payment Request मिलने के बाद आपका Bank जरूरी Validations करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "37",
+          "paragraph": 37,
+          "startSeconds": 210.9,
+          "endSeconds": 216.4,
+          "startFrame": 6327,
+          "narration": "जैसे आपके Account में पर्याप्त Balance है या नहीं, और Transaction Authorize हुई है या नहीं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "38",
+          "paragraph": 38,
+          "startSeconds": 216.4,
+          "endSeconds": 221.4,
+          "startFrame": 6492,
+          "narration": "सब कुछ सही होने पर आपके Account से पाँच सौ रुपये Debit किए जाते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "39",
+          "paragraph": 39,
+          "startSeconds": 221.4,
+          "endSeconds": 225.4,
+          "startFrame": 6642,
+          "narration": "फिर Receiver के Bank में पाँच सौ रुपये Credit किए जाते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "40",
+          "paragraph": 40,
+          "startSeconds": 225.4,
+          "endSeconds": 231.4,
+          "startFrame": 6762,
+          "narration": "अब आपके Account में नौ हजार पाँच सौ रुपये और राहुल के Account में दो हजार पाँच सौ रुपये हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "41",
+          "paragraph": 41,
+          "startSeconds": 231.4,
+          "endSeconds": 237.4,
+          "startFrame": 6942,
+          "narration": "इन Digital Records में बदलाव होने से आपको पैसे Transfer होने का अनुभव मिलता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "ledger.debit",
+          "paragraph": 38,
+          "startSeconds": 218.4,
+          "endSeconds": 221.4,
+          "startFrame": 6552,
+          "narration": "पाँच सौ",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        },
+        {
+          "id": "ledger.credit",
+          "paragraph": 39,
+          "startSeconds": 223.4,
+          "endSeconds": 225.4,
+          "startFrame": 6702,
+          "narration": "पाँच सौ",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 7,
+      "name": "Idempotency",
+      "title": "What if the request arrives twice?",
+      "component": "DuplicateTransactionSimulation",
+      "startSeconds": 237.4,
+      "endSeconds": 276.4,
+      "startFrame": 7122,
+      "durationInFrames": 1170,
+      "narrationSegment": "लेकिन यहाँ एक Programming Problem है।\n\nमान लो आपने पाँच सौ रुपये का Payment किया। Bank ने पैसे Debit कर दिए, लेकिन Network Problem की वजह से Application को Response नहीं मिला।\n\nअब अगर वही Request दोबारा भेजी जाए, तो क्या आपके Account से फिर पाँच सौ रुपये कटेंगे?\n\nऐसी Problems को Handle करने के लिए Payment Systems में एक महत्वपूर्ण Concept इस्तेमाल किया जाता है, जिसे कहते हैं आइडेम्पोटेंसी।\n\nTransaction की Unique Identity और उसके Status की मदद से System पहचान सकता है कि यह Payment पहले ही Process हो चुकी है।\n\nइससे एक ही Transaction को गलती से दो बार Process होने से रोकने में मदद मिलती है।",
+      "animationCues": [
+        {
+          "id": "42",
+          "paragraph": 42,
+          "startSeconds": 237.4,
+          "endSeconds": 239.4,
+          "startFrame": 7122,
+          "narration": "लेकिन यहाँ एक Programming Problem है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "43",
+          "paragraph": 43,
+          "startSeconds": 239.4,
+          "endSeconds": 248.4,
+          "startFrame": 7182,
+          "narration": "मान लो आपने पाँच सौ रुपये का Payment किया। Bank ने पैसे Debit कर दिए, लेकिन Network Problem की वजह से Application को Response नहीं मिला।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "44",
+          "paragraph": 44,
+          "startSeconds": 248.4,
+          "endSeconds": 254.4,
+          "startFrame": 7452,
+          "narration": "अब अगर वही Request दोबारा भेजी जाए, तो क्या आपके Account से फिर पाँच सौ रुपये कटेंगे?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "45",
+          "paragraph": 45,
+          "startSeconds": 254.4,
+          "endSeconds": 263.4,
+          "startFrame": 7632,
+          "narration": "ऐसी Problems को Handle करने के लिए Payment Systems में एक महत्वपूर्ण Concept इस्तेमाल किया जाता है, जिसे कहते हैं आइडेम्पोटेंसी।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "46",
+          "paragraph": 46,
+          "startSeconds": 263.4,
+          "endSeconds": 271.4,
+          "startFrame": 7902,
+          "narration": "Transaction की Unique Identity और उसके Status की मदद से System पहचान सकता है कि यह Payment पहले ही Process हो चुकी है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "47",
+          "paragraph": 47,
+          "startSeconds": 271.4,
+          "endSeconds": 276.4,
+          "startFrame": 8142,
+          "narration": "इससे एक ही Transaction को गलती से दो बार Process होने से रोकने में मदद मिलती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "retry.debit",
+          "paragraph": 43,
+          "startSeconds": 242.4,
+          "endSeconds": 248.4,
+          "startFrame": 7272,
+          "narration": "Debit",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        },
+        {
+          "id": "retry.timeout",
+          "paragraph": 43,
+          "startSeconds": 244.4,
+          "endSeconds": 248.4,
+          "startFrame": 7332,
+          "narration": "Network Problem",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        },
+        {
+          "id": "retry.idempotency",
+          "paragraph": 45,
+          "startSeconds": 260.4,
+          "endSeconds": 263.4,
+          "startFrame": 7812,
+          "narration": "आइडेम्पोटेंसी",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 8,
+      "name": "Pending payments",
+      "title": "When a confirmation goes missing",
+      "component": "PendingPayments",
+      "startSeconds": 276.4,
+      "endSeconds": 318.4,
+      "startFrame": 8292,
+      "durationInFrames": 1260,
+      "narrationSegment": "कभी-कभी ऐसा होता है कि आपके Account से पैसे कट जाते हैं, लेकिन Receiver को तुरंत नहीं मिलते।\n\nऐसा क्यों होता है?\n\nक्योंकि यह पूरी Process किसी एक Server या एक Database पर नहीं चल रही होती।\n\nइसमें कई अलग-अलग Banking Systems और Networks शामिल होते हैं।\n\nइसे हम Distributed System के एक उदाहरण के रूप में समझ सकते हैं।\n\nअगर किसी System से समय पर Confirmation नहीं मिलता, तो Transaction Pending दिखाई दे सकती है।\n\nबाद में Transaction Status Check करके पता लगाया जाता है कि Payment सफल हुई है या नहीं।\n\nअगर Receiver को पैसे Credit नहीं हो पाते, तो निर्धारित Process के अनुसार पैसे वापस करने के लिए Reversal किया जा सकता है।",
+      "animationCues": [
+        {
+          "id": "48",
+          "paragraph": 48,
+          "startSeconds": 276.4,
+          "endSeconds": 283.4,
+          "startFrame": 8292,
+          "narration": "कभी-कभी ऐसा होता है कि आपके Account से पैसे कट जाते हैं, लेकिन Receiver को तुरंत नहीं मिलते।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "49",
+          "paragraph": 49,
+          "startSeconds": 283.4,
+          "endSeconds": 284.4,
+          "startFrame": 8502,
+          "narration": "ऐसा क्यों होता है?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "50",
+          "paragraph": 50,
+          "startSeconds": 284.4,
+          "endSeconds": 290.4,
+          "startFrame": 8532,
+          "narration": "क्योंकि यह पूरी Process किसी एक Server या एक Database पर नहीं चल रही होती।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "51",
+          "paragraph": 51,
+          "startSeconds": 290.4,
+          "endSeconds": 294.4,
+          "startFrame": 8712,
+          "narration": "इसमें कई अलग-अलग Banking Systems और Networks शामिल होते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "52",
+          "paragraph": 52,
+          "startSeconds": 294.4,
+          "endSeconds": 298.4,
+          "startFrame": 8832,
+          "narration": "इसे हम Distributed System के एक उदाहरण के रूप में समझ सकते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "53",
+          "paragraph": 53,
+          "startSeconds": 298.4,
+          "endSeconds": 304.4,
+          "startFrame": 8952,
+          "narration": "अगर किसी System से समय पर Confirmation नहीं मिलता, तो Transaction Pending दिखाई दे सकती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "54",
+          "paragraph": 54,
+          "startSeconds": 304.4,
+          "endSeconds": 310.4,
+          "startFrame": 9132,
+          "narration": "बाद में Transaction Status Check करके पता लगाया जाता है कि Payment सफल हुई है या नहीं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "55",
+          "paragraph": 55,
+          "startSeconds": 310.4,
+          "endSeconds": 318.4,
+          "startFrame": 9312,
+          "narration": "अगर Receiver को पैसे Credit नहीं हो पाते, तो निर्धारित Process के अनुसार पैसे वापस करने के लिए Reversal किया जा सकता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 9,
+      "name": "Settlement",
+      "title": "When do the banks settle?",
+      "component": "NetSettlementDiagram",
+      "startSeconds": 318.4,
+      "endSeconds": 359.4,
+      "startFrame": 9552,
+      "durationInFrames": 1230,
+      "narrationSegment": "अब एक ऐसी बात समझते हैं, जो बहुत कम लोगों को पता होती है।\n\nआपके Bank Account में पैसे तुरंत Credit हो सकते हैं, लेकिन इसका मतलब यह नहीं है कि दोनों Banks के बीच Final Settlement भी उसी समय पूरा हो गया।\n\nमान लो Bank A के Customers ने Bank B के Customers को कुल एक लाख रुपये भेजे।\n\nऔर Bank B के Customers ने Bank A के Customers को सत्तर हजार रुपये भेजे।\n\nतो Net Settlement में Bank A को Bank B को तीस हजार रुपये देने होंगे।\n\nCustomer के Account में Payment तुरंत दिखाई दे सकती है, जबकि Banks के बीच Settlement निर्धारित Cycles के अनुसार होता है।\n\nयह Instant Payment और Interbank Settlement के बीच का अंतर है।",
+      "animationCues": [
+        {
+          "id": "56",
+          "paragraph": 56,
+          "startSeconds": 318.4,
+          "endSeconds": 322.4,
+          "startFrame": 9552,
+          "narration": "अब एक ऐसी बात समझते हैं, जो बहुत कम लोगों को पता होती है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "57",
+          "paragraph": 57,
+          "startSeconds": 322.4,
+          "endSeconds": 332.4,
+          "startFrame": 9672,
+          "narration": "आपके Bank Account में पैसे तुरंत Credit हो सकते हैं, लेकिन इसका मतलब यह नहीं है कि दोनों Banks के बीच Final Settlement भी उसी समय पूरा हो गया।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "58",
+          "paragraph": 58,
+          "startSeconds": 332.4,
+          "endSeconds": 338.4,
+          "startFrame": 9972,
+          "narration": "मान लो Bank A के Customers ने Bank B के Customers को कुल एक लाख रुपये भेजे।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "59",
+          "paragraph": 59,
+          "startSeconds": 338.4,
+          "endSeconds": 344.4,
+          "startFrame": 10152,
+          "narration": "और Bank B के Customers ने Bank A के Customers को सत्तर हजार रुपये भेजे।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "60",
+          "paragraph": 60,
+          "startSeconds": 344.4,
+          "endSeconds": 350.4,
+          "startFrame": 10332,
+          "narration": "तो Net Settlement में Bank A को Bank B को तीस हजार रुपये देने होंगे।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "61",
+          "paragraph": 61,
+          "startSeconds": 350.4,
+          "endSeconds": 354.4,
+          "startFrame": 10512,
+          "narration": "Customer के Account में Payment तुरंत दिखाई दे सकती है, जबकि Banks के बीच Settlement निर्धारित Cycles के अनुसार होता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "62",
+          "paragraph": 62,
+          "startSeconds": 354.4,
+          "endSeconds": 359.4,
+          "startFrame": 10632,
+          "narration": "यह Instant Payment और Interbank Settlement के बीच का अंतर है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "settlement.net",
+          "paragraph": 60,
+          "startSeconds": 348.4,
+          "endSeconds": 350.4,
+          "startFrame": 10452,
+          "narration": "तीस हजार",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 10,
+      "name": "Performance",
+      "title": "How can it all happen so fast?",
+      "component": "FastPayments",
+      "startSeconds": 359.4,
+      "endSeconds": 398.4,
+      "startFrame": 10782,
+      "durationInFrames": 1170,
+      "narrationSegment": "लेकिन इतनी सारी Processes होने के बाद भी Payment कुछ ही Seconds में कैसे हो जाती है?\n\nक्योंकि ये Systems Digital Information Exchange करते हैं, जिसमें Physical पैसे भेजने की जरूरत नहीं होती।\n\nAutomated Validations, तेज Network Communication और Efficient Database Operations की मदद से Requests जल्दी Process की जा सकती हैं।\n\nइसके अलावा बड़े Software Systems में Load Balancing और Multiple Servers जैसी Techniques का इस्तेमाल किया जा सकता है।\n\nजिससे बहुत सारे Users की Requests एक ही समय पर Handle की जा सकें।\n\nयानी इसके पीछे सिर्फ एक Application नहीं, बल्कि कई Technologies और Software Systems का पूरा Ecosystem काम कर रहा होता है।",
+      "animationCues": [
+        {
+          "id": "63",
+          "paragraph": 63,
+          "startSeconds": 359.4,
+          "endSeconds": 364.4,
+          "startFrame": 10782,
+          "narration": "लेकिन इतनी सारी Processes होने के बाद भी Payment कुछ ही Seconds में कैसे हो जाती है?",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "64",
+          "paragraph": 64,
+          "startSeconds": 364.4,
+          "endSeconds": 371.4,
+          "startFrame": 10932,
+          "narration": "क्योंकि ये Systems Digital Information Exchange करते हैं, जिसमें Physical पैसे भेजने की जरूरत नहीं होती।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "65",
+          "paragraph": 65,
+          "startSeconds": 371.4,
+          "endSeconds": 378.4,
+          "startFrame": 11142,
+          "narration": "Automated Validations, तेज Network Communication और Efficient Database Operations की मदद से Requests जल्दी Process की जा सकती हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "66",
+          "paragraph": 66,
+          "startSeconds": 378.4,
+          "endSeconds": 386.4,
+          "startFrame": 11352,
+          "narration": "इसके अलावा बड़े Software Systems में Load Balancing और Multiple Servers जैसी Techniques का इस्तेमाल किया जा सकता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "67",
+          "paragraph": 67,
+          "startSeconds": 386.4,
+          "endSeconds": 390.4,
+          "startFrame": 11592,
+          "narration": "जिससे बहुत सारे Users की Requests एक ही समय पर Handle की जा सकें।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "68",
+          "paragraph": 68,
+          "startSeconds": 390.4,
+          "endSeconds": 398.4,
+          "startFrame": 11712,
+          "narration": "यानी इसके पीछे सिर्फ एक Application नहीं, बल्कि कई Technologies और Software Systems का पूरा Ecosystem काम कर रहा होता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    },
+    {
+      "id": 11,
+      "name": "The complete journey",
+      "title": "One click. A whole ecosystem.",
+      "component": "CompleteJourney",
+      "startSeconds": 398.4,
+      "endSeconds": 441.4,
+      "startFrame": 11952,
+      "durationInFrames": 1290,
+      "narrationSegment": "तो अब जब आप Google Pay से पाँच सौ रुपये भेजोगे, तो आपको पता होगा कि उसके पीछे क्या हो रहा है।\n\nApplication Payment Request तैयार करता है।\n\nयू पी आई Network उसे सही Banking Systems तक पहुँचाता है।\n\nBank आपकी Authentication और Balance की Verification करता है।\n\nफिर Sender के Account से पैसे Debit होते हैं और Receiver के Account में Credit होते हैं।\n\nऔर आखिर में आपको दिखाई देता है Payment Successful।\n\nआपके लिए सिर्फ एक Button Click, लेकिन उसके पीछे काम कर रहे हैं कई Software Systems, Networks और Databases।\n\nइसी तरह रोज इस्तेमाल होने वाली Technologies के पीछे की Programming समझने के लिए Subscribe करें Enjoy Programming।",
+      "animationCues": [
+        {
+          "id": "69",
+          "paragraph": 69,
+          "startSeconds": 398.4,
+          "endSeconds": 406.4,
+          "startFrame": 11952,
+          "narration": "तो अब जब आप Google Pay से पाँच सौ रुपये भेजोगे, तो आपको पता होगा कि उसके पीछे क्या हो रहा है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "70",
+          "paragraph": 70,
+          "startSeconds": 406.4,
+          "endSeconds": 408.4,
+          "startFrame": 12192,
+          "narration": "Application Payment Request तैयार करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "71",
+          "paragraph": 71,
+          "startSeconds": 408.4,
+          "endSeconds": 412.4,
+          "startFrame": 12252,
+          "narration": "यू पी आई Network उसे सही Banking Systems तक पहुँचाता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "72",
+          "paragraph": 72,
+          "startSeconds": 412.4,
+          "endSeconds": 416.4,
+          "startFrame": 12372,
+          "narration": "Bank आपकी Authentication और Balance की Verification करता है।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "73",
+          "paragraph": 73,
+          "startSeconds": 416.4,
+          "endSeconds": 422.4,
+          "startFrame": 12492,
+          "narration": "फिर Sender के Account से पैसे Debit होते हैं और Receiver के Account में Credit होते हैं।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "74",
+          "paragraph": 74,
+          "startSeconds": 422.4,
+          "endSeconds": 426.4,
+          "startFrame": 12672,
+          "narration": "और आखिर में आपको दिखाई देता है Payment Successful।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "75",
+          "paragraph": 75,
+          "startSeconds": 426.4,
+          "endSeconds": 434.4,
+          "startFrame": 12792,
+          "narration": "आपके लिए सिर्फ एक Button Click, लेकिन उसके पीछे काम कर रहे हैं कई Software Systems, Networks और Databases।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "76",
+          "paragraph": 76,
+          "startSeconds": 434.4,
+          "endSeconds": 441.395,
+          "startFrame": 13032,
+          "narration": "इसी तरह रोज इस्तेमाल होने वाली Technologies के पीछे की Programming समझने के लिए Subscribe करें Enjoy Programming।",
+          "alignment": "Approximate phrase boundary matched to actual Whisper small transcription",
+          "source": "transcription.json"
+        },
+        {
+          "id": "recap.credit",
+          "paragraph": 73,
+          "startSeconds": 420.4,
+          "endSeconds": 422.4,
+          "startFrame": 12612,
+          "narration": "Receiver",
+          "alignment": "Approximate phrase-level concept anchor; not forced word alignment",
+          "source": "transcription.json"
+        }
+      ],
+      "transition": {
+        "type": "short opacity dissolve",
+        "inFrames": 10,
+        "outFrames": 8
+      }
+    }
+  ]
+}

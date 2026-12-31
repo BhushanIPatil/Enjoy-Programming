@@ -1,0 +1,13 @@
+# Approach 2 agent instructions
+
+Apply only when selected under the root AGENTS.md routing rules, including the final-script visual-production request, or when that selection is retained for the current video/task. Explicitly read [instructions.md](instructions.md) before working elsewhere in the project.
+
+## Final-script visual-production entry point
+
+When the user provides the final script with verified timing, dialogue and visual instructions and asks to proceed with visuals, execute visual production using [the final-script workflow](WORKFLOW.md#final-script-visual-production-entry-point). The supplied document is the production brief. Resolve the target from the request, document or unambiguous video context. Apply the stored video design settings and the selected part's instructions. Treat the request as visual sources only unless an export is explicitly requested. No narration audio is required for this visuals-only entry point. Do not use archive scripts or audio as production inputs. Ask only about missing essentials that prevent implementation; do not require a repeated prompt, an additional brief in another format or approval of already verified timing.
+
+Supplied dialogue is authoritative text. User-verified scene durations and timestamps are authoritative timing. Do not transcribe, invoke speech recognition/Whisper, infer word timings, listen to audit dialogue/sync, or realign animation through speech analysis. Do not run `audio:transcribe` or the legacy video analysis/validation pipeline; it performs checks beyond this approach's scope.
+
+Never invent missing essential timing, replace verified timing with estimates, rewrite narration, reorder scenes or request reconfirmation of already verified timings. Ask only for specific missing/inconsistent essentials. Preserve audio and report material metadata/timeline mismatches without trimming, stretching or retiming it.
+
+Use only this approach's lightweight checks. Shared visual design, deterministic Remotion architecture, resource permissions, original preservation and scoped execution remain applicable. This approach's [WORKFLOW.md](WORKFLOW.md) owns timing/checks and [VIDEO_PRODUCTION_STANDARDS.md](VIDEO_PRODUCTION_STANDARDS.md) owns its lightweight QA. Use its [prompt guide](VIDEO_GENERATION_PROMPT_GUIDE.md); do not load audio-first rules. Direct production/export from a supplied verified brief needs no additional review gate when the current request explicitly authorizes export. Sources-only requests do not authorize rendering. No external manual-platform automation, TTS or additional dependencies.

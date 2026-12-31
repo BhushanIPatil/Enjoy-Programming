@@ -1,0 +1,41 @@
+import {
+  ChartNoAxesCombined, CircleAlert, CodeXml, Cpu, Database, FileCode,
+  FlaskConical, FolderOpen, FunctionSquare, GitBranch, GitFork, Globe,
+  KeyRound, Layers, Link, MemoryStick, Monitor, Network, Package, Server,
+  Settings, ShieldCheck, Terminal, Timer, Trash2, TriangleAlert, Workflow, Zap,
+} from 'lucide-react';
+
+export const courseIcons = {
+  programming: CodeXml,
+  performance: Zap,
+  memorySafety: ShieldCheck,
+  compiler: Cpu,
+  memory: MemoryStick,
+  typedEffects: Workflow,
+  concurrency: GitBranch,
+  testing: FlaskConical,
+  verification: ShieldCheck,
+  cli: Terminal,
+  backend: Server,
+  database: Database,
+  networking: Network,
+  fileSystem: FolderOpen,
+  webAssembly: Globe,
+  desktopApplications: Monitor,
+  packages: Package,
+  ownership: KeyRound,
+  borrowing: Link,
+  errorHandling: CircleAlert,
+  limitations: TriangleAlert,
+  garbageCollection: Trash2,
+  executionTime: Timer,
+  benchmarks: ChartNoAxesCombined,
+  functions: FunctionSquare,
+  dataStructures: Layers,
+  dependencies: Network,
+  // The installed Lucide package has no Github export. Use a source-control
+  // icon for open source until a permitted official GitHub asset is supplied.
+  openSource: GitFork,
+  compilation: FileCode,
+  configuration: Settings,
+} as const;
