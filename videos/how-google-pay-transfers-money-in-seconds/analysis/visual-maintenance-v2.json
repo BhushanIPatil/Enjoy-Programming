@@ -1,0 +1,34 @@
+{
+  "output": "videos/how-google-pay-transfers-money-in-seconds/output/how-google-pay-transfers-money-in-seconds-v2.mp4",
+  "bytes": 39721521,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "videoDurationSeconds": "441.400000",
+  "containerDurationSeconds": "441.408000",
+  "frames": "13242",
+  "audio": {
+    "codec": "aac",
+    "sampleRate": "48000",
+    "channels": 2,
+    "packetCount": 20693,
+    "identicalToOriginalRenderedAudio": true
+  },
+  "protectedInputsAndOriginalMp4Unchanged": true,
+  "previewSeconds": [
+    2,
+    306,
+    418,
+    424
+  ],
+  "typecheck": "passed",
+  "completeFinalRenderCount": 1,
+  "modifiedFiles": [
+    "videos/how-google-pay-transfers-money-in-seconds/Video.tsx",
+    "videos/how-google-pay-transfers-money-in-seconds/graphics.tsx",
+    "videos/how-google-pay-transfers-money-in-seconds/scenes.tsx",
+    "videos/how-google-pay-transfers-money-in-seconds/theme.ts",
+    "videos/how-google-pay-transfers-money-in-seconds/motion.tsx",
+    "scripts/render-video.mjs"
+  ]
+}

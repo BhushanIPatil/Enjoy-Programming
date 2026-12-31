@@ -1,0 +1,14 @@
+{
+  "40": 225.4,
+  "hook.amount": 1.16,
+  "hook.pay": 3.03,
+  "hook.pin": 3.97,
+  "hook.processing": 5.17,
+  "hook.success": 8.64,
+  "upi.introduce": 48.73,
+  "request.amount": 113.3,
+  "request.sender": 114.0,
+  "request.receiver": 114.6,
+  "request.identity": 118.0,
+  "request.upi": 131.2
+}

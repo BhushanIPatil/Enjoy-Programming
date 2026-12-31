@@ -1,77 +1,7 @@
 # Node.js dependencies
 node_modules/
 
-# Build and render outputs
-.cache/
-out/
-output/
-build/
-dist/
-coverage/
-
-# Temporary files
-tmp/
-temp/
-*.tmp
-*.log
-*.tsbuildinfo
-
-# Audio files
-*.mp3
-*.wav
-*.m4a
-*.aac
-*.flac
-*.ogg
-*.opus
-*.aiff
-*.aif
-
-# Video files
-*.mp4
-*.mov
-*.avi
-*.mkv
-*.webm
-*.wmv
-*.m4v
-*.mpeg
-*.mpg
-
-# Video-specific raster images and thumbnails
-videos/**/*.png
-videos/**/*.jpg
-videos/**/*.jpeg
-videos/**/*.webp
-videos/**/*.gif
-videos/**/*.bmp
-videos/**/*.avif
-videos/**/*.tif
-videos/**/*.tiff
-
-# Generated video analysis and previews
-videos/**/analysis/
-videos/**/previews/
-videos/**/transcription.json
-
-# Downloaded Whisper binaries and models
+# Reinstallable Whisper binaries and downloadable models
 tools/whisper/
 tools/models/
 whisper-bin-x64.zip
-
-# Personal script archives
-videos/**/parts/**/script.txt
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# IDE files
-.idea/
-.vscode/

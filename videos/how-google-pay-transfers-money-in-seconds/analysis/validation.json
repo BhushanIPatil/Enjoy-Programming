@@ -1,0 +1,215 @@
+{
+  "sourceSha256": "98321bf3def2d9dedbcf5cf1e96de67f73ae7c365fa860ba889049b9ad6f8c34",
+  "originalAudioUnchanged": true,
+  "scenes": 11,
+  "dialogueParagraphs": 77,
+  "frameCoverage": "complete and contiguous",
+  "timingPrecision": "Approximate phrase-level timestamps. Small-model recognition errors and phrase timing uncertainty remain; on-screen text uses the original script concepts.",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSeconds": 441.395,
+  "frameDurationSeconds": 441.4,
+  "framePaddingSeconds": 0.0049999999999954525,
+  "installedVersions": {
+    "@remotion/install-whisper-cpp": "4.0.549",
+    "lucide-react": "1.89.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  },
+  "node": "v22.16.0",
+  "render": {
+    "path": "videos/how-google-pay-transfers-money-in-seconds/output/how-google-pay-transfers-money-in-seconds.mp4",
+    "bytes": 41153487,
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "unknown",
+          "profile": "100",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1920,
+          "height": 1080,
+          "coded_width": 1920,
+          "coded_height": 1080,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 2,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "16:9",
+          "pix_fmt": "yuvj420p",
+          "level": 40,
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "chroma_location": "center",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "30/1",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/90000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 39726000,
+          "duration": "441.400000",
+          "bit_rate": "547829",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "13242",
+          "extradata_size": 51,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]"
+          },
+          "side_data_list": [
+            {
+              "side_data_type": "ICC Profile"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "unknown",
+          "profile": "1",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "initial_padding": 0,
+          "id": "0x2",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 21187584,
+          "duration": "441.408000",
+          "bit_rate": "189375",
+          "nb_frames": "20693",
+          "extradata_size": 2,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ],
+      "format": {
+        "filename": "videos/how-google-pay-transfers-money-in-seconds/output/how-google-pay-transfers-money-in-seconds.mp4",
+        "nb_streams": 2,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "start_time": "0.000000",
+        "duration": "441.408000",
+        "size": "41153487",
+        "bit_rate": "745858",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.100",
+          "comment": "Made with Remotion 4.0.549"
+        }
+      }
+    },
+    "decodeCheck": "Entire file decoded without FFmpeg errors"
+  },
+  "mediaToolVersions": {
+    "ffmpeg": "ffmpeg version n7.1 Copyright (c) 2000-2024 the FFmpeg developers",
+    "ffprobe": "ffprobe version n7.1 Copyright (c) 2007-2024 the FFmpeg developers"
+  },
+  "audioCorrespondence": [
+    {
+      "startSeconds": 0.5,
+      "correlation": 0.9999941054655329,
+      "lagMilliseconds": 0
+    },
+    {
+      "startSeconds": 220,
+      "correlation": 0.9999911890292915,
+      "lagMilliseconds": 0
+    },
+    {
+      "startSeconds": 440,
+      "correlation": 0.9999969855648283,
+      "lagMilliseconds": 0
+    }
+  ],
+  "finalPreviewFrames": [
+    {
+      "seconds": 8.9,
+      "path": "videos/how-google-pay-transfers-money-in-seconds/output/final-preview-8-9.png"
+    },
+    {
+      "seconds": 227,
+      "path": "videos/how-google-pay-transfers-money-in-seconds/output/final-preview-227.png"
+    },
+    {
+      "seconds": 306,
+      "path": "videos/how-google-pay-transfers-money-in-seconds/output/final-preview-306.png"
+    },
+    {
+      "seconds": 438,
+      "path": "videos/how-google-pay-transfers-money-in-seconds/output/final-preview-438.png"
+    }
+  ]
+}

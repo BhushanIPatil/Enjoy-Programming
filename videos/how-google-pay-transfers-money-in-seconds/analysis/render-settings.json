@@ -1,0 +1,26 @@
+{
+  "composition": "GooglePayExplained",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 13242,
+  "codec": "h264",
+  "pixelFormat": "yuv420p",
+  "crf": 18,
+  "jpegQuality": 95,
+  "audioCodec": "aac",
+  "audioBitrate": "192k",
+  "concurrency": 4,
+  "sources": {
+    "src/index.ts": "64011242f8241dc9b512d93239846067f9a96f66931e22924d95d873bc377b81",
+    "src/Root.tsx": "a5e422dfb80db83bb62e68320412d6fd268538ed37d238875237dd20f7c75c25",
+    "remotion.config.ts": "456db2dbb3a8a969ba3aad9bf899f5704bb6f72412bc81ab1bcdf6222b10732b",
+    "package.json": "9c380099bd7fe3254b125b8c470eb11e5c3af8e3c4a1ee50061f00eab5317de0",
+    "videos/how-google-pay-transfers-money-in-seconds/Video.tsx": "ce3eaf4a2549633fdab5eb25dbc472c25060007279a6c1b95dd5429261b3e7ca",
+    "videos/how-google-pay-transfers-money-in-seconds/scenes.tsx": "59d89d4771f96a7f2ca01afea27570f821dbe54de2434d119eec718d9e6c993e",
+    "videos/how-google-pay-transfers-money-in-seconds/graphics.tsx": "86bc97cc31203bd48260c9ec699d1b822cf8f246a906af1049ae68f62756532f",
+    "videos/how-google-pay-transfers-money-in-seconds/motion.tsx": "747dc1605b0ee544bdd232b6dc913318b22b1e738612ff57afbc7ccf51bd4be3",
+    "videos/how-google-pay-transfers-money-in-seconds/theme.ts": "885916ba85a2c192258a2a8b1608990d58c1a6ddea05239f3f337baacf4f1946",
+    "videos/how-google-pay-transfers-money-in-seconds/timeline.json": "29ae6ff1f0332bf20cf17f0f49d3d09633505c4a94203ae85aeeeb31199a968a"
+  }
+}
