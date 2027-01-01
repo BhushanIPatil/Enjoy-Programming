@@ -11,6 +11,10 @@ This root file contains only common conventions. Production phases, timing decis
 
 Read root [AGENTS.md](AGENTS.md) for approach selection and scope, [shared design standards](VIDEO_PRODUCTION_STANDARDS.md), [common configuration](VIDEO_GENERATION_PROMPT_GUIDE.md) and [dependency inventory](DEPENDENCIES.md). Do not apply the unselected approach.
 
+## Personal reference file naming
+
+Follow the `manual-` filename prefix defined in [AGENTS.md](AGENTS.md#personal-reference-files--reserved-naming-convention). Codex excludes all `manual-*` files from production searches and inputs, including in topic, format and part folders. Ordinary filenames remain available for production and generated files. Explicitly designated production narration follows the selected approach's audio rules; production scripts and briefs use the approach's documented input names.
+
 ## Production preferences
 
 | Property | YouTube Short | Long-form video |
@@ -27,6 +31,10 @@ Read root [AGENTS.md](AGENTS.md) for approach selection and scope, [shared desig
 These are planning preferences, not hardcoded limits or requests to schedule automated production. Explicit video settings can change duration, dimensions, FPS or aspect ratio. The selected approach defines authoritative timing; planning targets are provisional. A topic may have either format or both; neither requires the other.
 
 
+## Script and upload preparation
+
+Use four separate copy-ready prompts in [content-prompts/](content-prompts/) for course continuity, content and publication preparation. For a course, use [COURSE_CONTEXT_GUIDELINES.md](content-prompts/COURSE_CONTEXT_GUIDELINES.md) with the syllabus and latest approved episode to create or update the rolling course context. Append that latest context to the next episode's script request; update it again after the script is approved. Copy [content-prompts/SCRIPT_SEO_GUIDELINES.md](content-prompts/SCRIPT_SEO_GUIDELINES.md) into an AI chat and replace `{topic}` and `{language}` to produce narration and its keyword plan. After script approval, use [content-prompts/YOUTUBE_METADATA_GUIDELINES.md](content-prompts/YOUTUBE_METADATA_GUIDELINES.md) with the approved script and original keyword plan to prepare upload metadata. Then use [content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md](content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) separately with the same plan and selected title to prepare the thumbnail. The selected approach owns audio/timing verification and render authorization; the user publishes manually. See the [quick workflow recap](HUMAN_WORKFLOW_GUIDE.md#quick-workflow-recap) when resuming in a new chat.
+
 ## Common folder and module conventions
 
 Use videos/<topic>/<short-video|long-form-video>/ with lowercase hyphenated topic names. Create only needed formats; keep each format's scripts, settings, audio, implementation and output separate. Additional Shorts may use descriptive subdirectories. Each video's instructions.md records its approach and permitted resources. Logical parts may use parts/part-NN/ and independent components/local timelines. The selected approach specifies whether audio belongs to a part, scene or continuous track and which input files are required. Do not require per-part audio in an approach using continuous audio.
@@ -41,16 +49,28 @@ Availability and permission are separate. Use the prompt guide's configuration f
 - An existing shared style implementation through code imports.
 - Shared styling assets embedded in output.
 - Shared motion components, shared programmatic visual components and components from earlier videos.
-- New video-specific components; modifications to shared components; promotion to the shared library.
+- New video-specific components; modifications to existing shared components; any restrictions on storing new reusable visuals in the global library.
 - Lucide React, custom SVG, React/CSS graphics and programmatic motion.
 - Supplied music and sound effects.
 
-Use the existing `styles/`, `branding/` and `components/` directories or explicitly identified existing paths; do not invent a new shared asset location. Permission to reference an animation is not permission to embed its footage. Permission to reuse a connector is not permission to import a previous video's theme or change its source. Only embed explicitly designated/permitted reusable materials. Shared modifications/promotion require explicit authorization and consideration of affected consumers.
+Use the existing `styles/`, `branding/` and `components/` directories or explicitly identified existing paths. The global programmatic library lives within `styles/shared/visuals/`. Permission to reference an animation does not authorize embedding its footage or importing a previous video's theme. Only embed explicitly designated/permitted reusable materials. Existing shared component modifications and historical promotions require scoped authorization and consideration of affected consumers; creating new reusable library entries during authorized visual implementation follows the default below.
 
-Absent authorization, external image downloads, image generation, paid asset platforms and extra dependency installation are disabled. Asset/style usage requires affirmative permission; otherwise choose permitted programmatic visuals and report the defaults used. If all usable visual methods are disabled or a required asset is missing, identify the concrete conflict instead of silently acquiring assets. If music/SFX are not supplied and generation/download is not authorized, use narration alone.
+Absent authorization, external image downloads, image generation, paid asset platforms and extra dependency installation are disabled. Asset and reference usage requires affirmative permission; registered programmatic visual and theme imports are permitted by default, subject to explicit video-specific restrictions. If all usable visual methods are disabled or a required asset is missing, identify the concrete conflict instead of silently acquiring assets. If music/SFX are not supplied and generation/download is not authorized, use narration alone.
 
 Read instructions in this inheritance order: root AGENTS, selected approach AGENTS/instructions, reusable standards/workflow, video-level instructions, selected part instructions, then the current execution request. This describes configuration layering, not a rule that places file content above a direct user instruction. The current request controls which parts and operations are authorized. Parts refine individual dialogue without accidentally changing the common identity. Follow explicit user-authorized exceptions to ordinary defaults; identify genuine unresolved conflicts rather than silently choosing a major change.
 
+
+## Global visual library and reuse-first workflow
+
+The [visual registry](styles/shared/visuals/VISUAL_REGISTRY.md) is the lightweight discovery index for the shared library. Its category structure and entry format are defined there. Existing registered programmatic visuals and theme configurations may be imported by default during authorized visual production, subject to explicit video/part permissions. Newly created reusable programmatic visuals belong in this library as part of the same authorized implementation. Explicit restrictions on shared imports or storage remain applicable.
+
+1. Before creating a visual, identify the concept, required motion, theme, layout and configurable properties. Search the registry by category, description and keywords, rather than scanning every source file or earlier video.
+2. Directly import a compatible registered component or configuration by its documented path/export and pass the required properties. Consult only the selected component's source or types if its documented API is insufficient. Combine registered components where useful.
+3. Create a new reusable component only when the existing library cannot meet the requirement through configuration or composition. Save it in the appropriate library category with a descriptive name, typed configurable properties, theme-aware defaults, deterministic frame-based motion and no video-specific script, narration, timeline or composition registration. Keep scene orchestration, exact content and one-off storytelling layouts in the video module.
+4. Add or update the registry entry in the same change as a reusable component's addition, modification, removal or API/path change. Preserve existing consumers and paths. Scoped authorization is required to modify/remove existing shared components or migrate historical implementations. Keep registry descriptions concise and accurate.
+5. Validate the new or reused visual within the selected approach's existing checks. Inspect relevant lighting, readability, clipping and depth effects in representative frames. Reuse valid evidence and avoid adding a separate render or review cycle.
+
+The library is part of the existing React/TypeScript/Remotion architecture. Import it directly from video modules. It does not introduce a separate entry point, framework, renderer or package.
 
 ## Existing tooling: capabilities versus future implementation
 

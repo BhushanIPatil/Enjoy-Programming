@@ -4,7 +4,7 @@ These are the preserved audio-first prompts. Select `Follow first approach` befo
 
 ## 5. ChatGPT prompt: prepare content and part-wise files
 
-Use this manually in ChatGPT; it prepares text and creative guidance, not audio or a runnable video project.
+Use this manually in ChatGPT; it prepares text and creative guidance. Include the [global script and SEO guidelines](../../../content-prompts/SCRIPT_SEO_GUIDELINES.md) when the chat cannot access the workspace.
 
 ```text
 Follow first approach.
@@ -14,6 +14,7 @@ Topic: [Topic]
 Format: [Short / long-form]
 Target duration: [Estimate; defaults about 30–60 seconds / 5–8 minutes]
 Target audience: [Audience]
+AI instructor name and playlist/series context: [Values or existing settings]
 Narration language: [Language]
 On-screen text language: [Language]
 Desired technical depth: [Depth]
@@ -26,6 +27,9 @@ Programmatic graphics only: [Yes / No]
 Exact future video directory: videos/[topic-name]/[short-video|long-form-video]/
 Additional video-specific configuration: [Paste filled configuration or describe choices]
 
+Apply content-prompts/SCRIPT_SEO_GUIDELINES.md for keyword planning, instructor introduction,
+subscription tagline, retention and channel sign-off. Keep the keyword plan
+separate from copy-ready narration.
 Create accurate, engaging narration with a strong hook, a focused explanation,
 relatable examples and a conclusion/CTA. Divide it into logical sentence/paragraph
 parts, normally about 5–15 seconds for Shorts or 10–30 seconds for long-form,

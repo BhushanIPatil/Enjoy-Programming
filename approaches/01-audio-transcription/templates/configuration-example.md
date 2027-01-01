@@ -51,7 +51,7 @@ Reuse components from previous videos: No
 Permitted component paths: Suitable generic components already available in components/ only
 Create new video-specific components when required: Yes
 Allow changes to shared components: No
-Promote new components to shared library: No
+Store newly created reusable visuals in the global library and update its registry: No (example-specific restriction)
 Use Lucide React: Yes
 Use custom SVGs: Yes
 Use React/CSS graphics: Yes

@@ -8,7 +8,23 @@ Read [WORKFLOW.md](WORKFLOW.md) for shared conventions and workflow entry points
 
 Read and follow [VIDEO_PRODUCTION_STANDARDS.md](VIDEO_PRODUCTION_STANDARDS.md) before planning or implementing any future video. It is the common specification for visual design, layout and motion; each approach owns its visual QA process. It applies to every topic, theme, duration, resolution and aspect ratio, including entirely programmatic videos that do not use shared styles or assets.
 
+The reusable manual content prompts are grouped under [content-prompts/](content-prompts/). Use the separate prompts for the requested content task: [content-prompts/SCRIPT_SEO_GUIDELINES.md](content-prompts/SCRIPT_SEO_GUIDELINES.md) for script and keyword planning, [COURSE_CONTEXT_GUIDELINES.md](content-prompts/COURSE_CONTEXT_GUIDELINES.md) for rolling course continuity, [content-prompts/YOUTUBE_METADATA_GUIDELINES.md](content-prompts/YOUTUBE_METADATA_GUIDELINES.md) for upload metadata, and [content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md](content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) for thumbnail generation. Reuse the original keyword plan across tasks. For a course episode, use the latest explicitly supplied course context and provide a refreshed context when requested after script approval. Preserve approved narration and the selected approach's timing and production scope.
+
 [WORKFLOW.md](WORKFLOW.md) holds shared technical conventions and routes to the selected approach's production workflow. [VIDEO_GENERATION_PROMPT_GUIDE.md](VIDEO_GENERATION_PROMPT_GUIDE.md) indexes approach-specific prompt guides and contains the shared configuration form; do not duplicate its templates here.
+
+## Restore workflow context
+
+When the user asks how the studio video generation flow works, what they need to do manually or what AI/Codex does, read the [quick workflow recap](HUMAN_WORKFLOW_GUIDE.md#quick-workflow-recap). Give a concise ordered summary with manual and AI/Codex responsibilities, the four separate copy-ready [course context](content-prompts/COURSE_CONTEXT_GUIDELINES.md), [script](content-prompts/SCRIPT_SEO_GUIDELINES.md), [metadata](content-prompts/YOUTUBE_METADATA_GUIDELINES.md) and [thumbnail](content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) prompts, selected approach's timing handoff, applicable export instruction and manual publishing. If the current video or approach is known, tailor the recap to it; otherwise explain both timing options briefly. This is an informational request and does not initiate production or change approach selection.
+
+## Personal reference files — reserved naming convention
+
+Within `videos/`, including topic, format and part folders, any filename beginning with `manual-` is reserved for the user's personal reference and tracking. Examples:
+
+- `manual-script.txt` — personal narration/script archive.
+- `manual-audio` or `manual-audio.<audio-extension>` (for example, `manual-audio.mp3`) — personal narration recording.
+- `manual-course-content.txt` — personal course outline, notes or content reference.
+
+Ignore all `manual-*` files during Codex production work. Do not open, read, parse, play, probe, analyze, summarize, reference or use their contents or metadata for continuity, technical content, visual planning, timing or any other production purpose. Recognize them by filename alone and exclude them from content searches. Ordinary filenames such as `script.txt` and `audio.mp3` remain available for production inputs or generated files, subject to the selected approach's rules. Use the explicitly supplied production script/brief, verified timeline where applicable and authorized assets. Preserve the existing files and their paths.
 
 ## Production approach selection
 
@@ -40,16 +56,16 @@ Use supplied original audio. Preserve original scripts, narration, assets and re
 
 ## Architecture and asset handling
 
-- `styles/`: shared visual and motion references, palettes, typography and evolving guidance. References guide implementation; they are not automatically renderable assets. Embed only materials explicitly designated for reuse and permitted for that use.
+- `styles/`: shared visual and motion references, palettes, typography and evolving guidance. `styles/shared/visuals/` is the global reusable programmatic visual library. Consult its [visual registry](styles/shared/visuals/VISUAL_REGISTRY.md) before creating visuals and follow the [reuse-first workflow](WORKFLOW.md#global-visual-library-and-reuse-first-workflow). References guide implementation and may be embedded only when explicitly designated and permitted.
 - `branding/`: shared channel logos, identity, intro and outro assets.
-- `components/`: reusable programmatic visuals, animations, effects, transitions and layouts, to be developed in a later approved phase.
+- `components/`: existing shared component location, preserved for compatibility. Store new reusable visuals, effects and theme configurations in `styles/shared/visuals/`.
 - New inputs use `videos/<topic>/<short-video|long-form-video>/`, with video-level instructions/script and `parts/part-01/`, `part-02/`, etc. The selected approach defines part/scene inputs and whether narration uses separate clips or a continuous track. Create only the needed format; keep both formats' content and output separate. Optional additional Shorts may use descriptive subdirectories under `short-video/`.
 - Keep generated modules within the existing root Remotion entry/registry architecture; no parallel app or mandatory extra source tree. Follow WORKFLOW.md for future module placement. Existing flat complete-audio projects, including Google Pay and any existing `videos/how-ai-agents-works/assets/` path, remain valid and must not be migrated without a separate request.
-- Resource availability does not authorize use. Follow separate video-specific permissions for topic assets, shared style references, shared style implementation, shared styling assets, shared motion/visual components and previous-video components. Prioritize permitted topic assets, then permitted branding/shared resources. Reuse permitted components before adding new ones; reuse does not authorize modifying shared components or promoting code into shared libraries. Branding remains subject to VIDEO_PRODUCTION_STANDARDS.md.
+- Follow separate video-specific permissions for topic assets, shared style references, shared style implementation, shared styling assets, shared motion/visual components and previous-video components. Registered programmatic visuals and new reusable library entries are permitted by default during authorized visual implementation, subject to explicit video-specific restrictions. Modifying existing shared components or migrating historical code still requires scoped authorization. Branding remains subject to VIDEO_PRODUCTION_STANDARDS.md.
 - Optional assets directories are needed only for provided resources. If assets/styles are disabled, use permitted programmatic graphics and an independent theme. External downloads/image generation are disabled unless explicitly authorized. An existing folder is not permission to use its contents.
 - Animate, resize, reposition, transform and combine supplied assets meaningfully. Preserve aspect ratios, transparency and quality. Use visual storytelling instead of displaying narration as text.
 - Supplement insufficient assets with React, CSS or SVG visuals and existing components. Report any required external asset to the user; do not automatically acquire it through external generation services.
-- Keep visual styles configurable per video and suitable for the topic and references. Do not establish final typography, palettes, motion language or transition rules during setup. Use references for inspiration, without copying existing videos.
+- Use the modern cinematic 3D technology design defaults in VIDEO_PRODUCTION_STANDARDS.md, with configurable light and dark themes and video-specific creative direction. Use references for inspiration, without copying existing videos.
 
 ## Implementation and delivery rules
 

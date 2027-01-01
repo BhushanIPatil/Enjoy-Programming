@@ -41,7 +41,7 @@ You do **not** prepare React/TypeScript, Remotion compositions, timelines, durat
 - [ ] Theme and programmatic visual preferences selected; unspecified non-permission design details may follow consistent project defaults.
 - [ ] Asset availability **and** usage permission specified, including No/Not Applicable when absent.
 - [ ] Shared style reference availability/use, shared implementation reuse and shared styling asset use specified separately.
-- [ ] Shared/previous-video component reuse, shared modifications and promotion permissions specified separately.
+- [ ] Shared/previous-video component reuse, shared modifications and any restrictions on global library storage specified separately.
 - [ ] Background music and SFX availability/use specified; narration alone is sufficient.
 - [ ] Transcription policy, validation level and part/full rendering preferences selected.
 - [ ] Additional instructions completed and an appropriate scoped Codex prompt selected.

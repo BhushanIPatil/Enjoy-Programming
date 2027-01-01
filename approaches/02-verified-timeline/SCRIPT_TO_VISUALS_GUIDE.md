@@ -4,7 +4,7 @@ This guide explains how to prepare narration, manually find the correct timestam
 
 ## Step 1 — Generate the script in ChatGPT
 
-Ask ChatGPT to write the narration script for your video topic. Review the script, make any necessary changes and finalize the exact words you want the narrator to speak.
+Copy the entire [content-prompts/SCRIPT_SEO_GUIDELINES.md](../../content-prompts/SCRIPT_SEO_GUIDELINES.md) into ChatGPT or your preferred AI chat. Replace `{topic}` and `{language}` in the opening prompt and submit it. For a course, use the [course context prompt](../../content-prompts/COURSE_CONTEXT_GUIDELINES.md) to initialize or carry forward the latest episode context, append it to the script request and refresh it after approval for the following episode. Include instructor name and playlist/series context when available; fill the instructor name during review if a placeholder remains. The AI returns the keyword plan and copy-ready narration. Review the script, make any necessary changes and finalize the exact words you want the narrator to speak.
 
 ## Step 2 — Generate the narration audio
 
@@ -20,9 +20,14 @@ You can use this prompt:
 
 ChatGPT gives you a list of narration points to locate in the audio. You only need to time the meaningful visual changes, rather than every individual word.
 
-## Step 4 — Manually check the actual timestamps
+## Step 4 — Generate and verify the actual timestamps
 
-Listen to your generated audio and locate each sentence or phrase identified by ChatGPT. Write down the actual start timestamps, plus the ending timestamp of the final segment. Record any intentional pauses and additional boundaries needed for changes within a segment.
+Choose either of these methods to obtain timestamps from your generated narration audio.
+
+- **Tool-assisted (saves manual effort):** [SubStamper](https://leplik.github.io/SubStamper/) — use it to generate timestamps from the audio, then review and correct the timestamps against the narration and the reference phrases identified by ChatGPT.
+- **Manual:** Listen to your generated audio, locate each sentence or phrase identified by ChatGPT, and record the timestamps yourself.
+
+With either method, record the actual start timestamps, the ending timestamp of the final segment, any intentional pauses and additional boundaries needed for changes within a segment. Use the verified values in the final visual production brief.
 
 For example, your notes might look like this:
 
@@ -37,7 +42,7 @@ These numbers are only an example. Your own timestamps must come from your actua
 
 ## Step 5 — Ask ChatGPT to prepare the final visual instructions
 
-Provide ChatGPT with the finalized narration script and the timestamps you manually recorded. Ask it to prepare a complete visual production brief containing the exact dialogue, the verified timing and what should appear or animate during each interval.
+Provide ChatGPT with the finalized narration script and the verified timestamps you recorded using either method. Ask it to prepare a complete visual production brief containing the exact dialogue, the verified timing and what should appear or animate during each interval.
 
 You can use this prompt:
 
@@ -58,6 +63,9 @@ This is an illustrative single-scene example. A real brief can contain several s
 Save or provide the completed brief to Codex, along with the target video or part if it is not clear from the current conversation or brief. Send this short request:
 
 ```text
+Video: Blood Programming Course
+Part: Part 01
+
 This is the final script and proceed with visuals generation with this script.
 ```
 
@@ -73,11 +81,13 @@ Codex follows the existing Approach 2 rules. Your manually verified times are au
 
 ## Quick reference
 
-1. Generate and finalize the narration script in ChatGPT.
+1. For a course, prepare the [rolling course context](../../content-prompts/COURSE_CONTEXT_GUIDELINES.md). Copy [content-prompts/SCRIPT_SEO_GUIDELINES.md](../../content-prompts/SCRIPT_SEO_GUIDELINES.md), replace `{topic}` and `{language}`, append the latest course context if applicable, generate and approve the narration, then refresh the course context for the next episode.
 2. Generate text-to-speech audio.
 3. Ask ChatGPT which narration points to time.
-4. Listen to the audio and manually record the actual timestamps.
+4. Generate timestamps using SubStamper or record them manually, then verify them against the audio.
 5. Ask ChatGPT to combine the exact dialogue, verified timestamps and visual instructions into the final production brief.
 6. Give the completed brief to Codex to create the synchronized visuals.
+7. Request export when needed. Use the [YouTube metadata prompt](../../content-prompts/YOUTUBE_METADATA_GUIDELINES.md) with the finalized script and original keyword plan to generate the matching title, description, tags and other metadata. Obtain the completed video's metadata package and verified subtitles from Codex.
+8. Use the [thumbnail generation prompt](../../content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) separately with the selected title and original keyword plan. Combine visuals and narration if needed, then publish manually.
 
 This is a manual reference for the preparation process. The [existing Approach 2 workflow](WORKFLOW.md) provides the technical production rules.

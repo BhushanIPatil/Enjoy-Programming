@@ -12,6 +12,16 @@ Video-specific instructions may select palettes, fonts, animation language, comp
 
 These standards are prospective. They do not authorize editing existing video-specific instructions, implementation, scripts, narration, timelines, assets or output, and do not authorize rendering, installations or publishing. Follow the user's authorized task scope and existing approval requirements.
 
+## Default visual identity and implementation
+
+Adopt a modern cinematic 3D technology design for future videos. Use layered depth, controlled neon accents, nuanced gradients, realistic directional shadows, subtle glass surfaces and purposeful dynamic lighting to make technical concepts visually engaging. Apply these selectively to support the current educational focal point; a simple code example or diagram may need only a restrained subset of the effects.
+
+- Establish coherent depth through perspective, layered surfaces, highlights, occlusion and contact shadows. Keep lighting direction and shadow softness consistent across related objects. Use translucent glass panels with crisp edges and readable backing surfaces where they help communicate structure.
+- In dark themes, use luminous accents with controlled bloom and distinguishable surfaces. In light themes, use more restrained glow, sufficiently saturated accents, subtle directional shadows and defined borders. Prevent glow from washing out text, icons, connectors or adjacent objects in either theme.
+- Prefer lightweight React components, CSS transforms (`perspective`, `rotateX`, `rotateY`, `translateZ`), gradients, SVG, shadows and existing deterministic Remotion animation capabilities. Use true 3D rendering only for a visual that needs geometry, depth interaction or camera movement that these methods cannot adequately express. Additional dependencies still require approval.
+- Animate lighting, camera-like movement, depth and transitions when they reinforce the narration. Limit overlapping glows, blur/filter layers, elaborate particle fields and constant background motion. Keep important text sharp and stable, maintain clear silhouettes and avoid excessive render cost.
+- Use the [global visual registry](styles/shared/visuals/VISUAL_REGISTRY.md) and [reuse-first workflow](WORKFLOW.md#global-visual-library-and-reuse-first-workflow) for reusable components and theme configurations. Apply these design requirements even when a video explicitly disables shared imports.
+
 ## 1. Layout, alignment and visual balance
 
 Design the frame around the current narration and its visual focal point. Use whitespace intentionally; avoid both crowded compositions and accidental empty regions. Intentional asymmetry is allowed for storytelling or hierarchy, but accidental misalignment is not.
@@ -111,6 +121,8 @@ For 9:16 Shorts, compose for the vertical canvas, often with vertically organize
 Maintain consistent card gaps/padding, icon-to-label gaps, title-to-description spacing, node spacing and connector clearance. Do not overcrowd the frame, but do not strand small standalone components in excessive empty space. Rebalance when elements enter/leave. Use space recovered from omitted footers, chapter labels and unused titles to improve graphic size and visual balance.
 
 ## 7. Narration-led motion graphics
+
+Use meaningful technical diagrams and illustrations and display important script keywords as readable contextual labels where they aid understanding. Synchronize visuals to the selected approach's authoritative timing. Keep labels concise and relevant.
 
 - Give each scene a clear focal point. Make the component currently discussed prominent; supporting elements should not compete with it.
 - Reveal concepts progressively with the narration, remove/minimize elements no longer relevant and transition smoothly between related explanations. Do not keep unnecessary interface elements permanently visible.

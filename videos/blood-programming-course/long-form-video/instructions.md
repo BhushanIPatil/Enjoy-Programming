@@ -2,6 +2,10 @@
 
 Production approach: Approach 2 — verified timeline.
 
+## Personal reference files
+
+All filenames beginning with `manual-` are personal reference files in the course topic, format and part folders, including `manual-script.txt`, `manual-audio.mp3` and `manual-course-content.txt`. Follow the [course AGENTS.md](../AGENTS.md#personal-reference-files) and root [naming convention](../../../AGENTS.md#personal-reference-files--reserved-naming-convention). Exclude these files from all production purposes, including searches, continuity, technical content, planning and duration checks. Ordinary filenames remain available for production.
+
 ## Video information
 
 - Format: long-form educational course, produced in consecutive parts for eventual assembly into a single video.
@@ -92,9 +96,9 @@ Each of the 12 numbered folders under `parts/` holds one independently developed
 
 - `production-brief.md` containing the user-verified scene durations, scene-relative timestamp intervals, exact spoken dialogue and animation guidance. The supplied verified timeline governs visual timing.
 
-The user may also keep `script.txt` in each part folder as a personal archive of their generated script. It is excluded from all visual-production inputs. Do not open, read, parse or reference it for any production purpose, including continuity, dialogue, animation planning, timing, technical content or visual decisions. Use only the explicitly supplied Approach 2 production brief, verified timeline and authorized resources for visual production.
+Use only the explicitly supplied Approach 2 production brief, verified timeline and authorized resources for visual production. Personal archives are excluded under the [personal reference files](#personal-reference-files) convention above.
 
-Audio files stored in numbered part folders are likewise personal archives for the user's own tracking. Do not open, play, inspect, analyze, probe for duration, reference or incorporate them for visual production. Use the verified timeline alone for visual timing. Only treat audio as a production input if the user separately and explicitly designates it for that purpose.
+Use the verified timeline alone for visual timing. Only treat ordinary audio files as production inputs if the user separately and explicitly designates them for narration.
 
 Use the [Approach 2 production brief template](../../../approaches/02-verified-timeline/templates/production-brief.md) for the required timing fields. A timestamped narration script may serve as the brief when it contains the required information. Each part's brief starts at its own local time zero for production. Parts may contain multiple scenes.
 
@@ -102,7 +106,7 @@ The course-level `components/` directory is reserved for reusable course-specifi
 
 ## Production settings
 
-- Audio delivery: visuals-only by default. Part-folder audio is personal archival material. If narration is explicitly designated for production in a future request, use the supplied clip or continuous-track mode under Approach 2.
+- Audio delivery: visuals-only by default. Files matching `manual-*` are personal archival material. If narration is explicitly designated for production in a future request, use the supplied clip or continuous-track mode under Approach 2.
 - Audio transcription and speech analysis: disabled.
 - Dialogue authority: exact user-supplied narration.
 - Timing authority: user-verified scene durations and scene-relative beat intervals.

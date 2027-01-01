@@ -15,18 +15,18 @@ Codex follows your supplied words and verified times. It does not transcribe the
 | Ask ChatGPT which sentences or phrases need timestamps, then listen to the audio and mark the real times | Converts the verified timing into deterministic animation frames and scene positions |
 | Ask ChatGPT to combine the dialogue, verified timeline and visual directions into the final script | Designs, arranges and animates the required diagrams, code, text and other graphics |
 | Submit the final script and ask for visuals; explicitly request MP4 export when needed | Builds the requested sources, performs applicable lightweight checks and exports when authorized |
-| Combine the narration with the visuals yourself if using visuals-only output, and publish manually | Uses original narration only when you explicitly designate it for a narrated composition |
+| Combine narration with the visuals yourself if using visuals-only output, review matching SEO title, description, tags and thumbnail concept, then publish manually | Uses original narration only when explicitly designated, and prepares [upload metadata](../../content-prompts/YOUTUBE_METADATA_GUIDELINES.md) using the approved script and keyword plan; use the [thumbnail prompt](../../content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) separately |
 
 For the complete manual process from script writing to submission, see [the simple script-to-visuals guide](SCRIPT_TO_VISUALS_GUIDE.md).
 
 ### Two ways to receive the video
 
-- **Visuals-only.** Keep your audio for personal timing or tracking. Supply the final verified script to Codex; no audio is needed for visual generation. Codex doesn't inspect an archive recording or use it to determine timing. Ask for an MP4 when you want the visual-only render.
+- **Visuals-only.** Keep your audio for personal timing or tracking. Supply the final verified script to Codex; no audio is needed for visual generation. Codex ignores all your `manual-*` personal reference files under the [root naming convention](../../AGENTS.md#personal-reference-files--reserved-naming-convention). Ask for an MP4 when you want the visual-only render.
 - **Visuals with narration.** Explicitly supply the original audio as a production input and request a composition containing it. Codex uses the verified timeline and checks only the necessary media information, preserving the original recording. No transcription or listening-based speech analysis is performed.
 
 ## Stage 1: prepare the scene script
 
-Ask ChatGPT or Codex for a script divided into scenes, with suggested visuals. A scene is one section of the explanation; it may contain several animation beats. A beat is one visual action within that scene, such as highlighting a number or moving a payment to another bank.
+Copy the entire [content-prompts/SCRIPT_SEO_GUIDELINES.md](../../content-prompts/SCRIPT_SEO_GUIDELINES.md) into your preferred AI chat, replace `{topic}` and `{language}` and generate the narration. For a course, append the latest course context from the [course context prompt](../../content-prompts/COURSE_CONTEXT_GUIDELINES.md) and refresh it after script approval. Approve the exact words before creating audio. Ask ChatGPT or Codex to divide the script into scenes with suggested visuals. A scene is one section of the explanation; it may contain several animation beats. A beat is one visual action within that scene, such as highlighting a number or moving a payment to another bank.
 
 ```text
 Follow second approach. Stage 1: prepare a Hindi Short script about bank balances,

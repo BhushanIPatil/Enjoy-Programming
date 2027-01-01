@@ -15,13 +15,13 @@ Read the [overall guide](../../HUMAN_WORKFLOW_GUIDE.md) for common settings and 
 | Supply visual ideas and any authorized resources | Plans the timing and builds animated diagrams, code, text and other visual elements |
 | Watch previews and request specific corrections | Checks the requested visuals, fixes reported defects and reuses completed parts |
 | Approve the final composition and request export | Assembles the requested completed parts, renders and checks the MP4 |
-| Publish the finished video | Saves the requested output in the video folder |
+| Review matching SEO title, description, tags and thumbnail concept, then publish the finished video manually | Saves the requested output and [upload metadata](../../content-prompts/YOUTUBE_METADATA_GUIDELINES.md) aligned with the approved script and keyword plan; use the [thumbnail prompt](../../content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) separately |
 
 Use this approach if you prefer Codex to work out synchronization from the recording. You can disable transcription where appropriate, but some precisely synchronized visual actions may need additional timing information. The recording is a production input for this audio-first workflow.
 
 ## Step 1: prepare and approve the content
 
-Choose the topic, audience, format and language. Ask ChatGPT or Codex to help write the narration and divide it into logical parts. Include simple visual guidance for each part, such as “show a request going from the app to the server.” Review and approve the words yourself.
+Choose the topic, audience, format and language. Copy the entire [content-prompts/SCRIPT_SEO_GUIDELINES.md](../../content-prompts/SCRIPT_SEO_GUIDELINES.md) into ChatGPT or your preferred AI chat and replace `{topic}` and `{language}` to generate the SEO-optimized narration. For a course, append the latest context from the [course context prompt](../../content-prompts/COURSE_CONTEXT_GUIDELINES.md), then refresh it after the script is approved. Ask ChatGPT or Codex to divide it into logical parts. Include simple visual guidance for each part, such as “show a request going from the app to the server.” Review and approve the words yourself.
 
 Use the [preparation checklist](templates/preparation-checklist.md), [shared choices](../../VIDEO_GENERATION_PROMPT_GUIDE.md#3-reusable-video-specific-additional-instructions) and [Approach 1 settings](templates/approach-settings.md) if you want a form. You can also describe the choices in normal language and have Codex format them.
 

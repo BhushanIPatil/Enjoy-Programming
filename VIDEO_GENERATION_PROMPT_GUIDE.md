@@ -7,6 +7,15 @@ This root guide owns common video identity, creative settings and resource permi
 
 Use the shared form below together with the selected approach's settings; do not combine both approaches. Prompt text does not run automatically. Root [AGENTS.md](AGENTS.md) selects the approach; root [WORKFLOW.md](WORKFLOW.md) owns common technical conventions.
 
+Use the prompts in [content-prompts/](content-prompts/) individually for their corresponding tasks:
+
+- [Course context and episode continuity](content-prompts/COURSE_CONTEXT_GUIDELINES.md) — initialize from the course syllabus or refresh after an approved episode; append the latest context to the next script request.
+- [Script and keyword plan](content-prompts/SCRIPT_SEO_GUIDELINES.md) — copy the entire file, replace `{topic}` and `{language}`, and append the course context for a course episode.
+- [YouTube upload metadata](content-prompts/YOUTUBE_METADATA_GUIDELINES.md) — use the finalized script and original keyword plan.
+- [YouTube thumbnail](content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) — use the same keyword plan and selected video title.
+
+For approach-specific production tasks in another chat without repository access, attach the relevant prompt and shared settings as needed.
+
 ## 3. Reusable Video-Specific Additional Instructions
 
 Copy this block into the chosen video's instructions.md or append it to a generation request. The stored file defines common choices; the current execution prompt still determines which parts and operations are authorized. Availability does not imply permission. Leave optional fields as None/Not Applicable, not ambiguous blanks.
@@ -22,6 +31,8 @@ Video format: [short-video / long-form-video]
 Exact video directory: videos/[topic-name]/[format]/[optional-short-variant/]
 Video objective: [Objective]
 Target audience: [Audience]
+AI instructor name: [Name or existing video/course setting]
+Playlist or series association: [Title/next episode if known]
 Narration language: [Language]
 On-screen text language: [Language]
 Resolution: [Format default or width x height]
@@ -38,8 +49,8 @@ Secondary color: [Color or appropriate default]
 Accent color: [Color or appropriate default]
 Primary/secondary/muted text colors: [Colors or readable theme defaults]
 Typography: [Available fonts or follow production standards]
-Visual/graphic design style: [Style]
-Animation style and complexity: [Style/complexity]
+Visual/graphic design style: [Modern cinematic 3D technology by default; explicit creative override]
+Animation style and complexity: [Restrained, narration-led motion and lighting; CSS-based depth by default]
 Transitions: [Existing video convention or purposeful transitions within the timing budget]
 Captions: [Off unless requested; timing follows the selected approach]
 Overall visual storytelling approach: [Approach]
@@ -58,7 +69,7 @@ Asset usage instructions: [Instructions or None]
 SHARED STYLING REFERENCES AND IMPLEMENTATION
 Shared styling references available: [Yes / No]
 Use shared styling references: [Yes / No]
-Use existing shared styling implementation: [Yes / No]
+Use existing shared styling implementation: [Yes by default for registered theme configurations / No if restricted]
 Shared styles directory/reference path: [Existing path or Not Applicable]
 Specific styles to reuse: [List or None]
 Styling restrictions: [Restrictions or None]
@@ -72,13 +83,13 @@ Allowed shared assets: [List and permitted embedding, or None]
 Restricted shared assets: [List or None]
 
 COMPONENT AND MOTION GRAPHICS REUSE
-Reuse existing motion graphics components: [Yes / No]
-Reuse existing programmatic visual components: [Yes / No]
+Reuse existing motion graphics components: [Yes by default for registered visuals / No if restricted]
+Reuse existing programmatic visual components: [Yes by default for registered visuals / No if restricted]
 Reuse components from previous videos: [Yes / No]
 Permitted component paths/names: [List or None]
 Create new video-specific components when required: [Yes / No]
 Allow changes to shared components: [No unless explicitly scoped]
-Promote new components to the shared library: [No unless explicitly scoped]
+Store newly created reusable visuals in the global library and update its registry: [Yes by default / explicit restriction]
 
 PROGRAMMATIC VISUALS
 Use Lucide React icons: [Yes / No]
@@ -109,6 +120,7 @@ Output path if export is requested: [Versioned path under this video's output/]
 Additional requirements: [Requirements or None]
 
 Follow AGENTS.md, WORKFLOW.md and VIDEO_PRODUCTION_STANDARDS.md.
+Consult styles/shared/visuals/VISUAL_REGISTRY.md using the shared reuse-first workflow.
 Preserve top-left scene titles and all established readability, contrast, spacing,
 alignment, safe-area and collision-prevention requirements. The current request
 controls execution scope; a saved rendering preference is not automatic permission

@@ -22,7 +22,9 @@ video/part instructions.
 If these are unavailable, use attached copies; report missing essential project
 access rather than claiming files were produced. Generate deterministic Remotion,
 React/TypeScript/CSS/SVG visuals through the existing root registry and permitted
-components. Preserve established architecture and unrelated/completed work.
+components. Apply the shared cinematic technology design standards and consult
+styles/shared/visuals/VISUAL_REGISTRY.md using the reuse-first workflow.
+Preserve established architecture and unrelated/completed work.
 
 Treat supplied dialogue as authoritative text and user-verified timestamps/durations
 as authoritative timing. A scene contains one or more animation beats; row times

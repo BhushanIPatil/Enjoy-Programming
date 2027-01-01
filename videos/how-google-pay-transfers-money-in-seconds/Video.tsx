@@ -17,5 +17,13 @@ const Scene: React.FC<{
 export const GooglePayVideo: React.FC = () => {
     const frame = useCurrentFrame();
     const globalOpacity = 1 - progress(frame, timeline.durationInFrames - 14, 14);
-    return <AbsoluteFill style={{ fontFamily: t.font, color: t.text, background: t.background, opacity: globalOpacity }}><style>{`*{box-sizing:border-box} svg{flex-shrink:0} body{margin:0}`}</style><GridBackground />{timeline.scenes.map(scene => <Sequence key={scene.id} from={scene.startFrame} durationInFrames={scene.durationInFrames}><Scene scene={scene}/></Sequence>)}<Audio src={staticFile('google-pay/voiceover.m4a')}/></AbsoluteFill>;
+    return <AbsoluteFill
+        style={{
+            fontFamily: t.font,
+            color: t.text,
+            background: t.background,
+            opacity: globalOpacity,
+            fontSize: 0
+        }}
+    ><style>{`*{box-sizing:border-box} svg{flex-shrink:0} body{margin:0}`}</style><GridBackground />{timeline.scenes.map(scene => <Sequence key={scene.id} from={scene.startFrame} durationInFrames={scene.durationInFrames}><Scene scene={scene}/></Sequence>)}<Audio src={staticFile('google-pay/voiceover.m4a')}/></AbsoluteFill>;
 };

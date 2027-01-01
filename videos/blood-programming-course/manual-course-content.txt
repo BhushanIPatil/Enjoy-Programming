@@ -1,0 +1,13 @@
+Part	Course topic						Status
+01	Introduction to Blood					Completed
+02	Why Blood Was Introduced				Current Topic
+03	Comparison with Existing Programming Languages		Pending
+04	Architecture and Compilation Process			Pending
+05	Basic Syntax and Programming Fundamentals		Pending
+06	Functions, Collections, Structs and Enums		Pending
+07	Memory Management and Ownership				Pending
+08	Typed Effects and Error Handling			Pending
+09	Concurrency and Parallelism				Pending
+10	Testing and Software Verification			Pending
+11	Performance and Benchmarking				Pending
+12	Real-World Applications, Limitations and Future		Pending

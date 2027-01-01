@@ -2,9 +2,31 @@
 
 Start here. This guide explains the project in everyday language. You do not need to write code or repeat the project's rules in every prompt.
 
+## Quick workflow recap
+
+In a new chat within the studio workspace, ask:
+
+> How does our video generation flow work? Briefly explain what I do manually, what AI does, and what Codex does, with the prompts and files I need.
+
+The four reusable AI prompts are grouped in [content-prompts/](content-prompts/). Follow this short sequence:
+
+| Step | You manually | AI / Codex |
+| --- | --- | --- |
+| 0. Course context (for a course) | Copy [COURSE_CONTEXT_GUIDELINES.md](content-prompts/COURSE_CONTEXT_GUIDELINES.md) with your syllabus for the first episode or previous context and approved script for later episodes. | AI returns a compact course context block including completed coverage, episode sequence and next topic. |
+| 1. Script | Copy the entire [content-prompts/SCRIPT_SEO_GUIDELINES.md](content-prompts/SCRIPT_SEO_GUIDELINES.md) into an AI chat, replace `{topic}` and `{language}` and append the latest course context for a course episode. Review and approve the script and fill the instructor name if needed. After approval, use the course context prompt again to refresh the next-episode handoff. | AI generates the keyword plan and copy-ready narration with channel identity and course continuity. The separately refreshed context is ready for the next episode. |
+| 2. Narration | Generate audio from the approved script in your preferred external text-to-speech tool. Store your own reference copies with the `manual-` prefix. | Codex does not generate narration. |
+| 3. Timing | Approach 2: ask AI which exact phrases to time, obtain their timestamps from the narration, verify them yourself, and submit them with the script. Approach 1: supply the approved script and explicitly designated production audio. | Approach 2: AI formats the verified times, exact dialogue and visual directions into a production brief. Approach 1: Codex works out timing from the supplied audio using the permitted methods. |
+| 4. Visuals | Approach 2: give Codex the final brief and say `This is the final script and proceed with visuals generation with this script.` Approach 1: request the selected part or parts. | Codex builds the synchronized Remotion sources, reuses registered visuals and applies the selected approach's checks. |
+| 5. Export | Request MP4 export when needed; for Approach 1, also approve the final composition first. Designate the original narration separately if requesting an Approach 2 narrated output. | Codex exports the authorized video. |
+| 6. SEO metadata | Copy [content-prompts/YOUTUBE_METADATA_GUIDELINES.md](content-prompts/YOUTUBE_METADATA_GUIDELINES.md) into an AI chat with the approved script and its keyword plan. Review the resulting title, description and tags. | AI or Codex generates the upload metadata, including verified chapters and SRT where timing evidence is available. Codex saves the completed video's local metadata package. |
+| 7. Thumbnail | Separately copy [content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md](content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md) into your preferred AI chat or image tool with the selected title and the same keyword plan. | AI produces the thumbnail concept, headline, image prompt and image when available and authorized. |
+| 8. Publish | Combine narration with visuals yourself when using visuals-only output, then manually upload the video with the approved thumbnail, title, description, tags and other metadata. | Codex provides the completed local deliverables. |
+
+For exact Approach 2 timing and final-brief prompts, see the [script-to-visuals guide](approaches/02-verified-timeline/SCRIPT_TO_VISUALS_GUIDE.md). For the audio-first route, see the [Approach 1 guide](approaches/01-audio-transcription/HUMAN_WORKFLOW_GUIDE.md).
+
 ## How the video is made
 
-**Choose the topic → prepare the script → create narration audio → use your chosen approach → get the finished MP4 → publish it yourself.**
+**Choose the topic → prepare course context if applicable → prepare the script and keyword plan → create narration audio → use your chosen approach → get the finished MP4 → prepare matching SEO metadata → generate thumbnail separately → publish it yourself.**
 
 You decide what the video says and how you want it to feel. You create the narration outside Codex using your chosen tool, such as Clipchamp or ElevenLabs. Codex builds animated graphics using Remotion, the tool that turns animation code into a video file. Approach 1 uses the supplied narration audio. Approach 2 supports visuals-only production or an explicitly requested composition containing the supplied original narration. No camera or presenter recording is needed.
 
@@ -49,7 +71,7 @@ You only need to provide video-specific decisions or new production inputs. Comm
 
 1. **Topic and purpose:** What should viewers understand? Who is the audience?
 2. **Format:** A vertical Short or a horizontal long-form video.
-3. **Script and visual ideas:** The exact spoken words, divided into manageable sections, and what you want the viewer to see. ChatGPT or Codex can help prepare this text; you approve it.
+3. **Script and visual ideas:** The exact spoken words, divided into manageable sections, and what you want the viewer to see. ChatGPT or Codex can help prepare this text using the [global script and SEO guidelines](content-prompts/SCRIPT_SEO_GUIDELINES.md), including the AI instructor introduction and channel sign-off; you approve it.
 4. **Original narration:** Generate and save the audio yourself. For Approach 1, supply the audio to Codex. For Approach 2 visuals-only work, use the recording yourself to measure the timestamps and supply only the final brief; provide original audio explicitly if requesting a narrated composition.
 5. **Design choices and resources:** Tell Codex about any desired style, text language, captions and files it may use. External pictures, music and logos are optional. Say whether shared project assets/components may be reused. If you supply no external assets, permitted programmatic shapes and diagrams can explain the topic.
 
@@ -76,13 +98,19 @@ Inside that video folder:
 | File or folder | Meaning |
 | --- | --- |
 | instructions.md | Your video choices, selected approach, creative guidance and resource permissions |
-| script.md | Your narration script when used as a production input; personal archives can be excluded in the video's instructions |
+| script.md | Your narration script when used as a production input |
+| course-context.md | Optional rolling course context for the next episode, saved in the course/topic folder |
+| manual-script.txt | Your personal script archive; Codex ignores this file |
+| manual-audio or manual-audio.<audio-extension> | Your personal audio archive; Codex ignores this file |
+| manual-course-content.txt | Your personal course notes or outline; Codex ignores this file |
 | parts/ | Separate logical sections and their inputs, when used |
 | production-brief.md | Approach 2's complete scene, timing and animation instructions |
 | assets/ | Optional provided resources that you allow Codex to use |
 | output/ | Preview files and explicitly requested finished MP4s |
+| youtube-metadata.md | Script keyword plan, aligned title, description, tags and other upload metadata for the completed video |
+| subtitles.srt | Verified subtitle cues where the necessary timing evidence is available |
 
-When audio is a production input, keep it at its supplied location and tell Codex its exact filename. The selected approach determines whether you use section/scene clips or one continuous recording. You can also keep personal script or audio archives in the video folders and mark them as excluded from production in the video instructions. Existing older videos keep their current folders.
+When audio is a production input, keep it at its supplied location and tell Codex its exact filename. The selected approach determines whether you use section/scene clips or one continuous recording. All filenames starting with `manual-` are automatically excluded under [AGENTS.md](AGENTS.md#personal-reference-files--reserved-naming-convention). You can keep them in your topic, format or part folders without repeating the exclusion in every request. Existing older videos keep their current folders.
 
 ## Which rules apply automatically?
 
@@ -93,6 +121,10 @@ You do **not** need to say “follow global standards.” Within this project, s
 | Root AGENTS.md | Tells Codex which approach to follow and what it may change |
 | Root WORKFLOW.md | Keeps the shared folder and technical conventions |
 | Root VIDEO_GENERATION_PROMPT_GUIDE.md | Holds common video/design choices and links to prompts |
+| content-prompts/COURSE_CONTEXT_GUIDELINES.md | Copy-ready course continuity and next-episode handoff prompt |
+| content-prompts/SCRIPT_SEO_GUIDELINES.md | Copy-ready script and keyword prompt; replace the topic and language |
+| content-prompts/YOUTUBE_METADATA_GUIDELINES.md | Copy-ready title, description, tags and other upload metadata prompt |
+| content-prompts/YOUTUBE_THUMBNAIL_GUIDELINES.md | Copy-ready thumbnail generation prompt using the same keywords and selected title |
 | Root VIDEO_PRODUCTION_STANDARDS.md | Keeps text readable, layouts balanced and graphics clear |
 | The same filenames inside your approach folder | Explain that approach's production steps, timing rules, prompts and checks |
 
@@ -100,7 +132,7 @@ You normally read these human guides and use the short prompts. Codex reads the 
 
 ## The visual quality rules shared by both approaches
 
-Both approaches use the same visual design requirements from [the shared production standards](VIDEO_PRODUCTION_STANDARDS.md). These apply regardless of the video's theme or length.
+Both approaches use the same visual design requirements from [the shared production standards](VIDEO_PRODUCTION_STANDARDS.md). These apply regardless of the video's theme or length. Future videos default to a modern cinematic technology style with restrained 3D depth, lighting and theme-aware accents. Codex checks the [global visual registry](styles/shared/visuals/VISUAL_REGISTRY.md) before creating visuals and registers newly created reusable components in the library.
 
 | Area | What Codex follows |
 | --- | --- |

@@ -7,6 +7,9 @@ Video directory / format: [Exact path; short-video or long-form-video]
 Audience / objective / language: [Values]
 Shared configuration / creative guidance reference: [Path or supplied settings]
 Provisional total duration: [Optional estimate]
+AI instructor name: [Configured name]
+Playlist / next episode: [If applicable]
+Keyword planning: [Primary keyword, 5–10 supporting keywords, target search intent; follow the global script and SEO guidelines]
 
 ## Scene [ID] — [Concept]
 
