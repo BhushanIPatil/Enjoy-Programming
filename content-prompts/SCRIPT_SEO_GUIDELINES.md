@@ -26,6 +26,12 @@ These guidelines apply to future Enjoy Programming scripts for Shorts, long-form
 - Clearly pronounce important English technical terms. For Hindi videos, use natural Hindi narration with English technical terminology; honor a different explicitly requested narration language.
 - Avoid keyword stuffing and unnecessary repetition. Prioritize educational value, clarity and technical accuracy.
 
+## Scene-ready narration for SubStamper
+
+- Write each sentence as one clear, self-contained visual beat that can be illustrated with a relevant scene or animation. Keep sentences concise and natural, with one main concept, action or explanation per sentence.
+- Split long sentences containing multiple ideas, examples, actions or unrelated clauses into separate complete sentences. Preserve natural narration flow and avoid fragments or unnecessary repetition.
+- Place each complete spoken sentence on its own line with natural sentence-ending punctuation. Keep the narration copy-ready for manual audio generation and subsequent sentence-level timestamping in SubStamper. The same sentences will later be paired with verified SRT timestamps and visual guidance. Do not include scene labels, timestamps or animation directions within the narration.
+
 ## Audience retention and channel identity
 
 - Begin with an engaging hook, question or problem and establish the video's purpose early.
